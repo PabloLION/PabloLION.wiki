@@ -14,3 +14,7 @@ Moved here 2021-09-14
 
 ## Connect Amplify to custom domain managed by Google Domains 
   https://docs.aws.amazon.com/amplify/latest/userguide/to-add-a-custom-domain-managed-by-google-domains.html
+
+## Tool
+
+Changed to [Nimbus Screenshot](https://chrome.google.com/webstore/detail/nimbus-screenshot-screen/bpconcjcammlapcogcnnelfmaeghhagj/related) from [Webpage Screenshot](https://chrome.google.com/webstore/detail/webpage-screenshot-entire/akgpcdalpfphjmfifkmfbpdmgdmeeaeo). The latter stuck at taking full page screenshot. (210916) 
