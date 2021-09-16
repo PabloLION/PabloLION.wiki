@@ -11,3 +11,6 @@ Moved here 2021-09-14
 ## UI 
 - Large dense text = ugly. Use more space + smaller text.
   Example: SnippetHub-web (commit d72a609f17eeef19a94e5f133b96dc6c7549e6ec feat(UI): Add content to MainPopular) vs https://www.npmjs.com/ (20210916)
+
+## Connect Amplify to custom domain managed by Google Domains 
+  https://docs.aws.amazon.com/amplify/latest/userguide/to-add-a-custom-domain-managed-by-google-domains.html
