@@ -5,4 +5,4 @@
 But acutally it is the `material-ui` is redirected. 
 Will keep reporting bugs. Congrats to the team. I prefer the new website UI to the one before.
 - Just see that they changed to `@mui` . . . I'm staying with v4 and do the migration later (procrastinate)
-
+- Usually I don't move to the new version but this time MUI X and new `styled`, new `sx` props are giving me so many "illusions" of using it. I am actually considering migrating to v5.
