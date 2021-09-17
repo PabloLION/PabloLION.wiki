@@ -1,1 +1,15 @@
-Welcome to the Pablion wiki!
+# ❤ Warm Welcome to the Pablion's Knowledge Base ❤
+
+I moved here since 2021-09-14. This is still a trail phase, I'm still looking for a wiki-like place. So far I've tried
+
+- Hexo
+- Obsidian
+
+## Temporary ToC
+[[Structured Knowledge Base]]
+[[Dev Diary]]
+
+### Todo 
+
+
+
