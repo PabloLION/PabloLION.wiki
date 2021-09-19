@@ -9,6 +9,7 @@ Will keep reporting bugs. Congrats to the team. I prefer the new website UI to t
 - Usually I don't move to the new version but this time MUI X and new `styled`, new `sx` props are giving me so many "illusions" of using it. I am actually considering migrating to v5.
 - Last straw: [Strict Mode support](https://mui.com/blog/mui-core-v5/#strict-mode-support)
 - To use the drop down menu correctly with strict mode, I think I should move. Problem was on [findDOMNode](https://stackoverflow.com/questions/61220424/material-ui-drawer-finddomnode-is-deprecated-in-strictmode)
+- At creating User Pool: if "email" is required, "unconfirmed" user cannot log in(sign in).
 
 ## Two-days trip on AWS customizing
 - 20210919
