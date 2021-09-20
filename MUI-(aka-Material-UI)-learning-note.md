@@ -16,3 +16,8 @@
 - `v4` (only this line) :get Checkbox value from useRef: `<REF>.current?.checked`
 - Migrating(v4->v5): In [v4 migration](https://mui.com/blog/mui-core-v5/#v4-migration), [VIDEO: Effective Refactoring with Codemods by Edd Yerburgh](https://www.youtube.com/watch?v=H9qtLutnT_g): First expose to `codemod`, `JSCodeshift`, [`AST`](https://en.wikipedia.org/wiki/Abstract_syntax_tree), ([playground](https://astexplorer.net)). I liked the video a lot, please do check it.
 - [[Anecdote|Coding-anecdotes#arrayprototypeflat-is-not-called-flatten-for-mootools]]
+
+## Clicking Ripple Effect only half width.
+- 20210920
+- Problem: Clicking Ripple only starts on the left half, not circle shape (ellipse).
+- Solotion: In my `index.css` file, it was set `* {max-width:100%}`. Changed it to `100vw`(if no wide button) or remove this rule.
