@@ -20,3 +20,4 @@ I moved here since 2021-09-14. This is still a trail phase, I'm still looking fo
 | AST   | Abstract Syntax Tree |
 | AWS   | Amazon Web Service   |
 | `SO`  | Stack Overflow       |
+| `GH`  | GitHub               |
