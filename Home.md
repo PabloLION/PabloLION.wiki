@@ -5,13 +5,6 @@ I moved here since 2021-09-14. This is still a trail phase, I'm still looking fo
 - Hexo
 - Obsidian
 
-## Temporary ToC
-
-- [[Structured Knowledge Base]]
-- [[Dev Diary]]
-
-### Todo
-
 ## Abbr.
 
 | Abbr. | Meaning              |
@@ -21,3 +14,9 @@ I moved here since 2021-09-14. This is still a trail phase, I'm still looking fo
 | AWS   | Amazon Web Service   |
 | `SO`  | Stack Overflow       |
 | `GH`  | GitHub               |
+
+## My Name Space
+
+| I use | Equivalents I don't use           | but additionally |
+| :---- | :-------------------------------- | :--------------- |
+| login | log in; log-in; sign in; sign-in; | logging-in       |
