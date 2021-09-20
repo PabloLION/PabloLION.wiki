@@ -1,4 +1,5 @@
 # Daily routains of coding
+This page contains short dev stroies and hyperlinks to larger part of notes.
 
 ## Congrats on MUI new version.
 - 20210917
@@ -11,14 +12,14 @@ Will keep reporting bugs. Congrats to the team. I prefer the new website UI to t
 - To use the drop down menu correctly with strict mode, I think I should move. Problem was on [findDOMNode](https://stackoverflow.com/questions/61220424/material-ui-drawer-finddomnode-is-deprecated-in-strictmode)
 - At creating User Pool: if "email" is required, "unconfirmed" user cannot log in(sign in).
 
-## Two-days trip on AWS customizing
-- 20210919
-- AWS and amplify use different users 
-- Amplify creates an assumed role, and it seems not possible to log out. So can't change users.
-- Amplify assumed role is also in the role list. **Role list can have more than one page.**
-- Not any Cognito User Pool can be used in Amplify (via `amplify import auth`). To use for "Pool and Identities", need to have a "Federated Identities" as well.
-- `InvalidParameterException`, `Cannot perform specific action because there does not exist a valid use pool domain associated with the user pool`: action here is means verification email not sent or some more thing, but the account is already created.
+## 20210919 [[Two-days trip on AWS customizing|AWS Learning note#two-days-trip-on-aws-customizing]]
+
 
 ## MUI(v5)
 - v4, 20210919: get Checkbox value from useRef: `<REF>.current?.checked`
 - Migrating(v4->v5): In [v4 migration](https://mui.com/blog/mui-core-v5/#v4-migration), [VIDEO: Effective Refactoring with Codemods by Edd Yerburgh](https://www.youtube.com/watch?v=H9qtLutnT_g): First expose to `codemod`, `JSCodeshift`, [`AST`](https://en.wikipedia.org/wiki/Abstract_syntax_tree), ([playground](https://astexplorer.net)). I liked the video a lot, please do check it.
+
+## GitHub Wiki
+
+- 20210920 
+- Cannot embed video. Best work around so far I'v seen is to add a video screen shot with hyperlink refering to the video address.
