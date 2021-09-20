@@ -7,8 +7,8 @@ I moved here since 2021-09-14. This is still a trail phase, I'm still looking fo
 
 ## Temporary ToC
 
-[[Structured Knowledge Base]]
-[[Dev Diary]]
+- [[Structured Knowledge Base]]
+- [[Dev Diary]]
 
 ### Todo
 
