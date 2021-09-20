@@ -10,7 +10,7 @@
 - 20210920
 - verify & confirm are different things.
 - Use a Pre-Sign Up Lambda trigger to set `event.response.autoConfirmUser = true`
-- Following [this `GH` answer](https://github.com/aws-amplify/amplify-js/issues/2588#issuecomment-735034792)
+- Following [this `GH` answer](https://github.com/aws-amplify/amplify-js/issues/2588#issuecomment-735034792), [values are here](https://github.com/aws-amplify/amplify-console/issues/1271#issuecomment-922628954)
 
 
 ## Amplify use `@aws-amplify/cli@latest`
