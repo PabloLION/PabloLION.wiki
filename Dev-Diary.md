@@ -18,3 +18,4 @@ This page contains short dev stories and hyperlinks to larger part of notes.
 - GitHub Wiki 
   - Cannot embed video. [Best work-around so far I'v seen](https://stackoverflow.com/a/14945782/16223122) is to add a video screen shot with hyperlink refering to the video address. 
   - Had to use <code>\`</code>, `GH` Doesn't support <code>\`</code> nor <code>\<pre\></code> nor <code>\<code\></code> tag in internal link `[[]]`
+  - Cannot import an `MD` to another. Best work-around: link wiki page of same repo: <code>../../wiki</code> reason here:  [`github/markup#346`](https://github.com/github/markup/issues/346) and [`github/markup#172`](https://github.com/github/markup/issues/172#issuecomment-33241601).
