@@ -1,1 +1,3 @@
-I'm a test sidebar
+#### Table of Contents
+- [[Structured Knowledge Base]]
+- [[Dev Diary]]
