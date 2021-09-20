@@ -1,2 +1,3 @@
+Anyone can take any idea from here, if it's for commercial use please let me test.
 ## Use VSCode markdown on `GH` wiki, Gmail ...
 ## Rate websites and show in Google search result. (By making on-page annotation and share)
