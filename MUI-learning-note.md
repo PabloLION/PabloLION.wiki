@@ -1,4 +1,4 @@
-## Congrats on MUI new version.
+## Congrats on MUI new version
 
 - 20210917
 - I was navigating to `mui icon` page with my Chrome Terminal command and I see a new UI and a new URL. For one second I thought my Chrome Terminal was down.
@@ -10,7 +10,7 @@
 - To use the drop down menu correctly with strict mode, I think I should move. Problem was on [findDOMNode](https://stackoverflow.com/questions/61220424/material-ui-drawer-finddomnode-is-deprecated-in-strictmode)
 - At creating User Pool: if "email" is required, "unconfirmed" user cannot log in(sign in).
 
-## MUI(v5)
+## Migration from v4 to v5
 
 - 20210919
 - `v4` (only this line) :get Checkbox value from useRef: `<REF>.current?.checked`
