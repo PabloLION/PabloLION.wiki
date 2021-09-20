@@ -1,25 +1,20 @@
-# Daily routains of coding
-This page contains short dev stroies and hyperlinks to larger part of notes.
+# Daily routines of coding
 
-## Congrats on MUI new version.
-- 20210917
-- I was navigating to `mui icon` page with my Chrome Terminal command and I see a new UI and a new URL. For one second I thought my Chrome Terminal was down. 
-But acutally it is the `material-ui` is redirected. 
-Will keep reporting bugs. Congrats to the team. I prefer the new website UI to the one before.
-- Just see that they changed to `@mui` . . . I'm staying with v4 and do the migration later (procrastinate)
-- Usually I don't move to the new version but this time MUI X and new `styled`, new `sx` props are giving me so many "illusions" of using it. I am actually considering migrating to v5.
-- Last straw: [Strict Mode support](https://mui.com/blog/mui-core-v5/#strict-mode-support)
-- To use the drop down menu correctly with strict mode, I think I should move. Problem was on [findDOMNode](https://stackoverflow.com/questions/61220424/material-ui-drawer-finddomnode-is-deprecated-in-strictmode)
-- At creating User Pool: if "email" is required, "unconfirmed" user cannot log in(sign in).
+This page contains short dev stories and hyperlinks to larger part of notes.
 
-## 20210919 [[Two-days trip on AWS customizing|AWS Learning note#two-days-trip-on-aws-customizing]]
+## 20210917
 
+- [[Congrats on MUI new version|MUI-(aka-Material-UI)-learning-note#congrats-on-mui-new-version]]
 
-## MUI(v5)
-- v4, 20210919: get Checkbox value from useRef: `<REF>.current?.checked`
-- Migrating(v4->v5): In [v4 migration](https://mui.com/blog/mui-core-v5/#v4-migration), [VIDEO: Effective Refactoring with Codemods by Edd Yerburgh](https://www.youtube.com/watch?v=H9qtLutnT_g): First expose to `codemod`, `JSCodeshift`, [`AST`](https://en.wikipedia.org/wiki/Abstract_syntax_tree), ([playground](https://astexplorer.net)). I liked the video a lot, please do check it.
+## 20210919
 
-## GitHub Wiki
+- [[Two-days trip on AWS customizing|AWS Learning note#two-days-trip-on-aws-customizing]]
 
-- 20210920 
-- Cannot embed video. [Best work-around so far I'v seen](https://stackoverflow.com/a/14945782/16223122) is to add a video screen shot with hyperlink refering to the video address.
+## 20210920
+
+- [[Amplify automatically login after sign-up|AWS-Learning-note#amplify-automatically-login-after-sign-up]]
+- [[Amplify use \`@aws-amplify/cli@latest\`|AWS-Learning-note#amplify-use-aws-amplifyclilatest]]
+- [[MUI migrate to V5|MUI-(aka-Material-UI)-learning-note#migration-from-v4-to-v5]]
+- GitHub Wiki 
+  - Cannot embed video. [Best work-around so far I'v seen](https://stackoverflow.com/a/14945782/16223122) is to add a video screen shot with hyperlink refering to the video address. 
+  - Had to use <code>\`</code>, `GH` Doesn't support <code>\`</code> nor <code>\<pre\></code> nor <code>\<code\></code> tag in internal link `[[]]`
