@@ -22,4 +22,4 @@ Will keep reporting bugs. Congrats to the team. I prefer the new website UI to t
 ## GitHub Wiki
 
 - 20210920 
-- Cannot embed video. Best work around so far I'v seen is to add a video screen shot with hyperlink refering to the video address.
+- Cannot embed video. [Best work-around so far I'v seen](https://stackoverflow.com/a/14945782/16223122) is to add a video screen shot with hyperlink refering to the video address.
