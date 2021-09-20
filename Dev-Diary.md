@@ -21,3 +21,4 @@ Will keep reporting bugs. Congrats to the team. I prefer the new website UI to t
 
 ## MUI(v5)
 - v4, 20210919: get Checkbox value from useRef: `<REF>.current?.checked`
+- Migrating(v4->v5): In [v4 migration](https://mui.com/blog/mui-core-v5/#v4-migration), [VIDEO: Effective Refactoring with Codemods by Edd Yerburgh](https://www.youtube.com/watch?v=H9qtLutnT_g): First expose to `codemod`, `JSCodeshift`, [`AST`](https://en.wikipedia.org/wiki/Abstract_syntax_tree), ([playground](https://astexplorer.net)). I liked the video a lot, please do check it.
