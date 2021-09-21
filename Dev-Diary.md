@@ -20,3 +20,8 @@ This page contains short dev stories and hyperlinks to larger part of notes.
   - Had to use <code>\`</code>, `GH` Doesn't support <code>\`</code> nor <code>\<pre\></code> nor <code>\<code\></code> tag in internal link `[[]]`
   - Cannot import an `MD` to another. Best work-around: link wiki page of same repo: <code>../../wiki</code> reason here:  [`github/markup#346`](https://github.com/github/markup/issues/346) and [`github/markup#172`](https://github.com/github/markup/issues/172#issuecomment-33241601).
 - [[Fix Clicking Ripple Effect only half width|https://github.com/Pablion/Pablion/wiki/MUI-(aka-Material-UI)-learning-note#fix-clicking-ripple-effect-only-half-width]]
+
+## 20210921
+
+- Redux: 
+  - Tried to have `createStore` for dev mode and prod mode with dynamic export and import. Failed. Used [this](https://stackoverflow.com/questions/18118222/dynamically-import-module-in-typescript) on `SO`
