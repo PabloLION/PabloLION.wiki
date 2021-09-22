@@ -19,7 +19,7 @@ This page contains short dev stories and hyperlinks to larger part of notes.
   - Cannot embed video. [Best work-around so far I'v seen](https://stackoverflow.com/a/14945782/16223122) is to add a video screen shot with hyperlink refering to the video address. 
   - Had to use <code>\`</code>, `GH` Doesn't support <code>\`</code> nor <code>\<pre\></code> nor <code>\<code\></code> tag in internal link `[[]]`
   - Cannot import an `MD` to another. Best work-around: link wiki page of same repo: <code>../../wiki</code> reason here:  [`github/markup#346`](https://github.com/github/markup/issues/346) and [`github/markup#172`](https://github.com/github/markup/issues/172#issuecomment-33241601).
-- [[Fix Clicking Ripple Effect only half width|https://github.com/Pablion/Pablion/wiki/MUI-(aka-Material-UI)-learning-note#fix-clicking-ripple-effect-only-half-width]]
+- [[MUI: Fix Clicking Ripple Effect only half width|https://github.com/Pablion/Pablion/wiki/MUI-(aka-Material-UI)-learning-note#fix-clicking-ripple-effect-only-half-width]]
 
 ## 20210921
 
@@ -27,3 +27,7 @@ This page contains short dev stories and hyperlinks to larger part of notes.
   - Tried to have `createStore` for dev mode and prod mode with dynamic export and import. Failed. Used [this](https://stackoverflow.com/questions/18118222/dynamically-import-module-in-typescript) on `SO`.
   - Typing redux store `ReturnType<typeof store.getState>` in [official document](https://redux.js.org/tutorials/typescript-quick-start) can also be `ReturnType<typeof reducers>`
   - Add default value to `state` argument of reduecer can avoid `EmptyObject | never` in the return value, while declaring reducer return value can not.
+
+## 20210922
+
+- [[MUI: Trying to add animation/transition on dark mode toggle|https://github.com/Pablion/Pablion/wiki/MUI-(aka-Material-UI)-learning-note#trying-to-add-animationtransition-on-dark-mode-toggle]]
