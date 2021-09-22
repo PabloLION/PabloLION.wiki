@@ -21,3 +21,23 @@
 - 20210920
 - Problem: Clicking Ripple only starts on the left half, not circle shape (ellipse).
 - Solotion: In my `index.css` file, it was set `* {max-width:100%}`. Changed it to `100vw`(if no wide button) or remove this rule.
+
+## Trying to add animation/transition on dark mode toggle
+
+- 20210922
+- Overriding with `index.css` doesn't work:
+  My components has `Computed` Attr. like below, yet there's no transition.
+  ```transition-delay 0s, 0s
+  transition-duration 5s, 5s
+  transition-property background-color, color
+  transition-timing-function ease-in, ease-in
+  ```
+- Changing `.css` with `yarn start` re-render will not "recreate the entire component tree"([quote origin=MUI#6685](https://github.com/mui-org/material-ui/issues/6685)) while changing theme will, also input-boxes will be cleared.
+- Current best work-around:
+  - In short: Don't use MUI theme.
+  - [joshwcomeau](https://www.joshwcomeau.com/css/css-variables-for-react-devs/#in-a-react-app)
+  - [MUI#12827](https://github.com/mui-org/material-ui/issues/12827#issuecomment-667072854)
+- **My solution**: wait for MUI upgrade, having a lot faith in the team. 
+- Further questions
+  - SSR rendering - [MUI#27651](https://github.com/mui-org/material-ui/issues/27651)
+  - Performant dataviz page - [MUI#25018](https://github.com/mui-org/material-ui/issues/25018)
