@@ -8,16 +8,26 @@ Moved to Side bar. [[_Sidebar]]
 
 ## Abbr.
 
-| Abbr. | Meaning              |
-| :---- | :------------------- |
-| Abbr. | Abbreviation(s)      |
-| AST   | Abstract Syntax Tree |
-| AWS   | Amazon Web Service   |
-| `SO`  | Stack Overflow       |
-| `GH`  | GitHub               |
+- Title case + `.` like `Abbr.` for non-frequently used words
+- small case like `dev` for frequently used words
+
+| Abbr.     | Meaning              |
+| :-------- | :------------------- |
+| Abbr.     | Abbreviation(s)      |
+| AST       | Abstract Syntax Tree |
+| Attr.     | Attribute(s)         |
+| AWS       | Amazon Web Service   |
+| dev       | develope, developing |
+| dev deps  | dev dependencies     |
+| dev env   | dev environment      |
+| `GH`      | GitHub               |
+| prod mode | production mode      |
+| `SO`      | Stack Overflow       |
+
 
 ## My Name Space
 
-| I use | Equivalents I don't use           | but additionally |
-| :---- | :-------------------------------- | :--------------- |
-| login | log in; log-in; sign in; sign-in; | logging-in       |
+| I use   | Equivalents that I don't use      | but additionally |
+| :------ | :-------------------------------- | :--------------- |
+| login   | log in; log-in; sign in; sign-in; | logging-in       |
+| dataviz | data visualization; datavis       | -                |
