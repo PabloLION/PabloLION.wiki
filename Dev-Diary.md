@@ -31,3 +31,10 @@ This page contains short dev stories and hyperlinks to larger part of notes.
 ## 20210922
 
 - [[MUI: Trying to add animation/transition on dark mode toggle|https://github.com/Pablion/Pablion/wiki/MUI-(aka-Material-UI)-learning-note#trying-to-add-animationtransition-on-dark-mode-toggle]]
+
+## 20210922
+
+- React Hook use local storage: 
+  - used: [react-storage-hooks](https://www.npmjs.com/package/react-storage-hooks) with advanced usage
+  - watching [usehooks-ts](https://www.npmjs.com/package/usehooks-ts), [website](https://usehooks-typescript.com/react-hook/use-local-storage)
+  - didn't use: [react-use-storage-state](https://www.npmjs.com/package/react-use-storage-state)
