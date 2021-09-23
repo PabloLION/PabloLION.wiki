@@ -45,4 +45,4 @@
 ## Change input box autofill style (`:-webkit-autofill`)
 
   - 20210923
-  - [override `MuiOutlinedInput` style](https://github.com/mui-org/material-ui/issues/283#issuecomment-848309052), in MUIv5 it is like [this answer from me](https://github.com/mui-org/material-ui/issues/12827#issuecomment-667072854)
+  - [override `MuiOutlinedInput` style](https://github.com/mui-org/material-ui/issues/283#issuecomment-848309052), in MUIv5 it is like [this answer from me](https://github.com/mui-org/material-ui/issues/283#issuecomment-925484837)
