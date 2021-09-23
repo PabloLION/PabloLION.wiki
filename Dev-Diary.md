@@ -35,6 +35,6 @@ This page contains short dev stories and hyperlinks to larger part of notes.
 ## 20210922
 
 - React Hook use local storage: 
-  - used: [react-storage-hooks](https://www.npmjs.com/package/react-storage-hooks) with advanced usage
-  - watching [usehooks-ts](https://www.npmjs.com/package/usehooks-ts), [website](https://usehooks-typescript.com/react-hook/use-local-storage)
-  - didn't use: [react-use-storage-state](https://www.npmjs.com/package/react-use-storage-state)
+  - used: [usehooks-ts](https://www.npmjs.com/package/usehooks-ts), [website](https://usehooks-typescript.com/react-hook/use-local-storage)
+  - didn't use: [react-storage-hooks](https://www.npmjs.com/package/react-storage-hooks) with advanced usage (for [not-syncing problem](https://github.com/soyguijarro/react-storage-hooks/issues/49))
+  - didn't use: [react-use-storage-state](https://www.npmjs.com/package/react-use-storage-state), I don't like the API names.
