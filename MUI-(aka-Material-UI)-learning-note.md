@@ -41,3 +41,8 @@
 - Further questions
   - SSR rendering - [MUI#27651](https://github.com/mui-org/material-ui/issues/27651)
   - Performant dataviz page - [MUI#25018](https://github.com/mui-org/material-ui/issues/25018)
+
+## Change inputbox autofill style (`:-webkit-autofill`)
+
+  - 20210923
+  - [override `MuiOutlinedInput` style](https://github.com/mui-org/material-ui/issues/283#issuecomment-848309052), in MUIv5 it is like [this answer from me](https://github.com/mui-org/material-ui/issues/12827#issuecomment-667072854)
