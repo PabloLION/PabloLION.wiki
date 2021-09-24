@@ -1,6 +1,11 @@
-# Daily routines of coding
+# Note of daily coding
 
 This page contains short dev stories and hyperlinks to larger part of notes.
+
+## 20210924
+
+- ES6 
+  - [Classes are not just syntactic sugar for the prototypal pattern](https://stackoverflow.com/questions/36419713/are-es6-classes-just-syntactic-sugar-for-the-prototypal-pattern-in-javascript/47671709)
 
 ## 20210923
 
