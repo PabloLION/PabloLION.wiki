@@ -2,6 +2,11 @@
 
 This page contains short dev stories and hyperlinks to larger part of notes.
 
+## 20210925
+- `GH` OAuth following [Official Guide](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
+  - CORS problem on First step. [Solved by `YT`](https://www.youtube.com/watch?v=wcUdBgktd4s): The `GET` method is just redirect.
+
+
 ## 20210924
 
 - ES6 
