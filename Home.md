@@ -23,6 +23,7 @@ Moved to Side bar. [[_Sidebar]]
 | `GH`      | GitHub               |
 | prod mode | production mode      |
 | `SO`      | Stack Overflow       |
+| `YT`      | YouTube              |
 
 
 ## My Name Space
