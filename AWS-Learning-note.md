@@ -28,7 +28,7 @@
 ## Amplify Accessing [Environment variables](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html)
 
 - @2021-09-26
-- Solution: On Amplify-backend: See `Q1`,`Q2`,`Q3` below. Locally, please commend [this answer on "How to add environment variables to AWS amplify?"](https://stackoverflow.com/a/68581407/16223122), and also [this one on "Adding an .env file to React Project"](https://stackoverflow.com/a/49579700/16223122) which refers to [Adding Custom EV](https://create-react-app.dev/docs/adding-custom-environment-variables/)
+- Solution: On Amplify-backend: See `Q3`,`Q4` below. Locally, please commend [this answer on "How to add environment variables to AWS amplify?"](https://stackoverflow.com/a/68581407/16223122), and also [this one on "Adding an .env file to React Project"](https://stackoverflow.com/a/49579700/16223122) which refers to [Adding Custom EV](https://create-react-app.dev/docs/adding-custom-environment-variables/)
 - Amplify remote EV not tested @2021-09-26
 - _Environment variables_, short as **EV** in this chapter.
 - It is said in the [Environment variables](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html) page:
@@ -36,6 +36,7 @@
 - Also, it is shown how to access EV after publish(seems broken?), but did'nt tell us how we can read them from a local test build.
   - seems broken for these questions on `SO`
   - [Q1:How to add environment variables to AWS amplify?](https://stackoverflow.com/questions/64072288/how-to-add-environment-variables-to-aws-amplify)
+  - [Q2:Amplify save environment variables to backend](https://stackoverflow.com/questions/66176973/amplify-save-environment-variables-to-backend/69331262#69331262)
 - Many questions on `SO` but few are answered.
-  - [Q2:How to use AWS Amplify environment variables in React app?](https://stackoverflow.com/questions/66138372/how-to-use-aws-amplify-environment-variables-in-react-app)
-  - [Q3:How to add environment variables to AWS amplify?](https://stackoverflow.com/questions/64072288/how-to-add-environment-variables-to-aws-amplify/67318125#67318125), by the way, we don't have to use "[secrets manager](https://aws.amazon.com/secrets-manager/)" when hosting on Amplify. The [AWS Systems Manager console](https://console.aws.amazon.com/systems-manager/) on [EV Page](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html#environment-secrets) actually does the same job, with free pricing plan.
+  - [Q3:How to use AWS Amplify environment variables in React app?](https://stackoverflow.com/questions/66138372/how-to-use-aws-amplify-environment-variables-in-react-app)
+  - [Q4:How to add environment variables to AWS amplify?](https://stackoverflow.com/questions/64072288/how-to-add-environment-variables-to-aws-amplify/67318125#67318125), by the way, we don't have to use "[secrets manager](https://aws.amazon.com/secrets-manager/)" when hosting on Amplify. The [AWS Systems Manager console](https://console.aws.amazon.com/systems-manager/) on [EV Page](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html#environment-secrets) actually does the same job, with free pricing plan.
