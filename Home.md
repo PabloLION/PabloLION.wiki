@@ -32,3 +32,15 @@ Moved to Side bar. [[_Sidebar]]
 | :------ | :-------------------------------- | :--------------- |
 | login   | log in; log-in; sign in; sign-in; | logging-in       |
 | dataviz | data visualization; datavis       | -                |
+
+## Feedback on `GH` wiki
+
+Please improve. I want to keep building my wiki here.
+
+### Feature request
+
+- Download my wiki pages, same as [publish wiki from main repo](https://github.com/github/feedback/discussions/4653)
+- Search engines. It cannot be called a WIKI without search. Workaround [Permit search engines to index Github wikis](https://github.com/github/feedback/discussions/4992)
+- Editing Tool: [Better with VScode Online](https://github.com/github/feedback/discussions/4731#discussioncomment-1385187)
+- Image import, same-origin markdown import: related to [Wiki: allow pasting images into wiki pages](https://github.com/github/feedback/discussions/5753), and from year 2015, 
+[Re-use documentation => Modular Markdown for README.md to "include" instead of "link" to another file](https://github.com/isaacs/github/issues/471)
