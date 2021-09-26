@@ -1,15 +1,20 @@
 # Note of daily coding
 
-This page contains short dev stories and hyperlinks to larger part of notes.
+- This page contains short dev stories and hyperlinks to larger part of notes.
+- Ordered counter-chronologically.
+
+## 20210926
+
+- [[AWS: Amplify Accessing Environment variables|AWS-Learning-note#amplify-accessing-environment-variables]]
 
 ## 20210925
+
 - `GH` OAuth following [Official Guide](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
   - CORS problem on First step. [Solved by `YT`](https://www.youtube.com/watch?v=wcUdBgktd4s): The `GET` method is just redirect.
 
-
 ## 20210924
 
-- ES6 
+- ES6
   - [Classes are not just syntactic sugar for the prototypal pattern](https://stackoverflow.com/questions/36419713/are-es6-classes-just-syntactic-sugar-for-the-prototypal-pattern-in-javascript/47671709)
   - [JavaScript has no user-defined operator overloading](https://stackoverflow.com/questions/43369984/change-behavior-of-operators)
   - But the value get by `valueOf()` can be overloaded [like this](https://stackoverflow.com/questions/19620667/javascript-operator-overloading)
