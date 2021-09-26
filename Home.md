@@ -4,6 +4,7 @@ I moved here since 2021-09-14. This is still a test phase, I'm still looking for
 
 ## Table Of Content
 
+Most pages have counter-chronological order. But to make chapters has increasing difficulty(pre-requesit knowledge etc...), some pages are ordered chronologically.
 Moved to Side bar. [[_Sidebar]]
 
 ## Abbr.
@@ -32,6 +33,7 @@ Moved to Side bar. [[_Sidebar]]
 | :------ | :-------------------------------- | :--------------- |
 | login   | log in; log-in; sign in; sign-in; | logging-in       |
 | dataviz | data visualization; datavis       | -                |
+| page    | documents/contents of this wiki   | -                |
 
 ## Feedback on `GH` wiki
 
