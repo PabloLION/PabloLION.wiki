@@ -39,6 +39,7 @@ Please improve. I want to keep building my wiki here.
 
 ### Feature request
 
+- 20210926
 - Download my wiki pages, same as [publish wiki from main repo](https://github.com/github/feedback/discussions/4653)
 - Search engines. It cannot be called a WIKI without search. Workaround [Permit search engines to index Github wikis](https://github.com/github/feedback/discussions/4992)
 - Editing Tool: [Better with VScode Online](https://github.com/github/feedback/discussions/4731#discussioncomment-1385187)
