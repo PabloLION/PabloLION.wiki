@@ -1,9 +1,3 @@
-## `Array.prototype.flat()` is not called `flatten` for [mootools](https://mootools.net/).
-
-- 20210920
-- [Chrome Discussion](https://developers.google.com/web/updates/2018/03/smooshgate)
-- [MDN Discussion](https://bugzilla.mozilla.org/show_bug.cgi?id=1443630)
-
 ## `.NET` full form
 
 - 20210926
@@ -12,5 +6,10 @@
   > DOTNET 就是.NET， 严格说是：.Net Framework 框架 。但为什么叫 DOTNET（.NET）呢？在计算机行业 DOT 是 Distributed Object Technology 的简称，意为分布式对象技术。DOT 恰好与“点”的英语单词相同，DOT 的音标[dɔt]。.NET 是一个微软开发的编程环境，里面可以使用 C#,VB 等多种编程语言。
 - What is `DOT`
   > Distributed objects technology works by intercepting calls to distributed objects and executing system code which carries out the process of locating objects and sending data and execution instructions. All this is carried out ‘under the bonnet’ with the programmer not being forced to include communication code. The architecture of a distributed objects system is shown in Figure 2. Here, a number of objects spread around a collection of computers communicate by invoking methods, all data transfer being carried out by means of arguments to the method calls which correspond to the messages.
-  > [source](https://www.open.edu/openlearn/science-maths-technology/computing-and-ict/systems-computer/distributed-paradigms/content-section-3.1)
-  > ![distributed objects architecture](https://www.open.edu/openlearn/ocw/pluginfile.php/70301/mod_oucontent/oucontent/536/4f2d983c/66461a7f/m879_1_002i.jpg)
+  > [source](https://www.open.edu/openlearn/science-maths-technology/computing-and-ict/systems-computer/distributed-paradigms/content-section-3.1) > ![distributed objects architecture](https://www.open.edu/openlearn/ocw/pluginfile.php/70301/mod_oucontent/oucontent/536/4f2d983c/66461a7f/m879_1_002i.jpg)
+
+## `Array.prototype.flat()` is not called `flatten` for [mootools](https://mootools.net/).
+
+- 20210920
+- [Chrome Discussion](https://developers.google.com/web/updates/2018/03/smooshgate)
+- [MDN Discussion](https://bugzilla.mozilla.org/show_bug.cgi?id=1443630)
