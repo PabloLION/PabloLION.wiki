@@ -40,3 +40,6 @@
 - Many questions on `SO` but few are answered.
   - [Q3:How to use AWS Amplify environment variables in React app?](https://stackoverflow.com/questions/66138372/how-to-use-aws-amplify-environment-variables-in-react-app)
   - [Q4:How to add environment variables to AWS amplify?](https://stackoverflow.com/questions/64072288/how-to-add-environment-variables-to-aws-amplify/67318125#67318125), by the way, we don't have to use "[secrets manager](https://aws.amazon.com/secrets-manager/)" when hosting on Amplify. The [AWS Systems Manager console](https://console.aws.amazon.com/systems-manager/) on [EV Page](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html#environment-secrets) actually does the same job, with free pricing plan.
+  - @2021-09-26
+  - Tested Amplify remote EV, in build settings, both way(with/without `{}` works).
+  - Made [a PR](https://github.com/awsdocs/aws-amplify-console-user-guide/pull/54) on official doc
