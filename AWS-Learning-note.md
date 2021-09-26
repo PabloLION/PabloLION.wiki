@@ -28,7 +28,7 @@
 ## Amplify Accessing [Environment variables](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html)
 
 - @2021-09-26
-- Solution: On Amplify-backend: See `Q1`,`Q2`,`Q3` below. Locally, please commend [this answer on "How to add environment variables to AWS amplify?"](https://stackoverflow.com/a/68581407/16223122) , and also [this one on "Adding an .env file to React Project"](https://stackoverflow.com/a/49579700/16223122)
+- Solution: On Amplify-backend: See `Q1`,`Q2`,`Q3` below. Locally, please commend [this answer on "How to add environment variables to AWS amplify?"](https://stackoverflow.com/a/68581407/16223122), and also [this one on "Adding an .env file to React Project"](https://stackoverflow.com/a/49579700/16223122) which refers to [Adding Custom EV](https://create-react-app.dev/docs/adding-custom-environment-variables/)
 - Amplify remote EV not tested @2021-09-26
 - _Environment variables_, short as **EV** in this chapter.
 - It is said in the [Environment variables](https://docs.aws.amazon.com/amplify/latest/userguide/environment-variables.html) page:
