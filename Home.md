@@ -45,3 +45,4 @@ Please improve. I want to keep building my wiki here.
 - Editing Tool: [Better with VScode Online](https://github.com/github/feedback/discussions/4731#discussioncomment-1385187)
 - Image import, same-origin markdown import: related to [Wiki: allow pasting images into wiki pages](https://github.com/github/feedback/discussions/5753), and from year 2015, 
 [Re-use documentation => Modular Markdown for README.md to "include" instead of "link" to another file](https://github.com/isaacs/github/issues/471)
+- Keyboard shorcut button. At least let us(users) easily know this thing exists. **Type question mark(`Shift`+`/`), with no focused element on this page, if you have a US keyboard, and you'll see the pop-up.**
