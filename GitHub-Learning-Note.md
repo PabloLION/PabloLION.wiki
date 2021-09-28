@@ -21,7 +21,7 @@ The three steps in [Official Guide](https://docs.github.com/en/developers/apps/b
 - "GitHub OAuth Apps cannot have multiple callback URLs, unlike GitHub Apps", origin: [Last line of Official Doc](https://docs.github.com/en/developers/apps/building-oauth-apps/creating-an-oauth-app) To solve this(for test), I redirect `snippethub.dev` back to `localhost` with `react-route-dom`.
 - Learned [`URL API` on MDN](https://developer.mozilla.org/en-US/docs/Web/API/URL_API), [`URLSearchParams` on MDN](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams).
 - When using [`react-route-dom` nested-routing/nesting](https://reactrouter.com/web/example/nesting), (**Using `nested-routing`** across my knowledge base) remove `exact` prop.
-- Setup [[Amplify Environment variables|AWS-Learning-note#amplify-accessing-environment-variables]] after comparing [Data Protection in Amplify](https://docs.aws.amazon.com/amplify/latest/userguide/data-protection.html)
+- Setup [[Amplify Environment variables|AWS-Learning-note#amplify-accessing-environment-variables]] after comparing [Data Protection in Amplify](https://docs.aws.amazon.com/amplify/latest/userguide/data-protection.html), following [this](https://create-react-app.dev/docs/adding-custom-environment-variables)
 
 ## Get user's access token
 
