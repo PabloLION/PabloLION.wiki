@@ -31,11 +31,12 @@ Moved to Side bar. [[_Sidebar]]
 
 - `YYYY-MM-DD`: Date format. With `@`(at), date of creation, for readability.
 
-| I use   | Equivalents that I don't use      | but additionally |
-| :------ | :-------------------------------- | :--------------- |
-| login   | log in; log-in; sign in; sign-in; | logging-in       |
-| dataviz | data visualization; datavis       | -                |
-| page    | documents/contents of this wiki   | -                |
+| I use          | Equivalents that I don't use      | but additionally |
+| :------------- | :-------------------------------- | :--------------- |
+| login          | log in; log-in; sign in; sign-in; | logging-in       |
+| dataviz        | data visualization; datavis       | -                |
+| page           | documents/contents of this wiki   | -                |
+| nested-routing | nesting                           |
 
 ## Feedback on `GH` wiki
 
