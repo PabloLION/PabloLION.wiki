@@ -3,23 +3,30 @@
 - This page contains short dev stories and hyperlinks to larger part of notes.
 - Ordered counter-chronologically.
 
-## 20210926
+## 2021-09-28
+
+- [[GH OAuth: Get user's access token|GitHub-Learning-Note#get-users-access-token]]
+
+## 2021-09-27
+
+- [[GH OAuth: Redirect users back by GitHub|GitHub-Learning-Note#redirect-users-back-by-github]]
+
+## 2021-09-26
 
 - [[AWS: Amplify Accessing Environment variables|AWS-Learning-note#amplify-accessing-environment-variables]]
 
-## 20210925
+## 2021-09-25
 
-- `GH` OAuth following [Official Guide](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
-  - CORS problem on First step. [Solved by `YT`](https://www.youtube.com/watch?v=wcUdBgktd4s): The `GET` method is just redirect.
+- [[GH OAuth: Request users' GitHub identity by redirect|GitHub-Learning-Note#request-users-github-identity-by-redirect]]
 
-## 20210924
+## 2021-09-24
 
 - ES6
   - [Classes are not just syntactic sugar for the prototypal pattern](https://stackoverflow.com/questions/36419713/are-es6-classes-just-syntactic-sugar-for-the-prototypal-pattern-in-javascript/47671709)
   - [JavaScript has no user-defined operator overloading](https://stackoverflow.com/questions/43369984/change-behavior-of-operators)
   - But the value get by `valueOf()` can be overloaded [like this](https://stackoverflow.com/questions/19620667/javascript-operator-overloading)
 
-## 20210923
+## 2021-09-23
 
 - React Hook use local storage: ([inspired by this page](https://usehooks.com/))
   - used: [usehooks-ts](https://www.npmjs.com/package/usehooks-ts), [website](https://usehooks-typescript.com/react-hook/use-local-storage)
@@ -28,18 +35,18 @@
   - didn't use: [@rehooks/local-storage](https://www.npmjs.com/package/@rehooks/local-storage), I don't like the API names.
 - [[MUI: Change input box autofill style|MUI-(aka-Material-UI)-learning-note#change-input-box-autofill-style--webkit-autofill]]
 
-## 20210922
+## 2021-09-22
 
 - [[MUI: Trying to add animation/transition on dark mode toggle|MUI-(aka-Material-UI)-learning-note#trying-to-add-animationtransition-on-dark-mode-toggle]]
 
-## 20210921
+## 2021-09-21
 
 - Redux:
   - Tried to have `createStore` for dev mode and prod mode with dynamic export and import. Failed. Used [this](https://stackoverflow.com/questions/18118222/dynamically-import-module-in-typescript) on `SO`.
   - Typing redux store `ReturnType<typeof store.getState>` in [official document](https://redux.js.org/tutorials/typescript-quick-start) can also be `ReturnType<typeof reducers>`
   - Add default value to `state` argument of reduecer can avoid `EmptyObject | never` in the return value, while declaring reducer return value can not.
 
-## 20210920
+## 2021-09-20
 
 - [[AWS: Amplify automatically login after sign-up|AWS-Learning-note#amplify-automatically-login-after-sign-up]]
 - [[AWS: Amplify use \`@aws-amplify/cli@latest\`|AWS-Learning-note#amplify-use-aws-amplifyclilatest]]
@@ -50,10 +57,10 @@
   - Cannot import an `MD` to another. Best work-around: link wiki page of same repo: <code>../../wiki</code> reason here: [`github/markup#346`](https://github.com/github/markup/issues/346) and [`github/markup#172`](https://github.com/github/markup/issues/172#issuecomment-33241601).
 - [[MUI: Fix Clicking Ripple Effect only half width|MUI-(aka-Material-UI)-learning-note#fix-clicking-ripple-effect-only-half-width]]
 
-## 20210919
+## 2021-09-19
 
 - [[AWS: Two-days trip on AWS customizing|AWS Learning note#two-days-trip-on-aws-customizing]]
 
-## 20210917
+## 2021-09-17
 
 - [[MUI: Congrats on MUI new version|MUI-(aka-Material-UI)-learning-note#congrats-on-mui-new-version]]
