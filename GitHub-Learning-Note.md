@@ -10,12 +10,13 @@ The three steps in [Official Guide](https://docs.github.com/en/developers/apps/b
 ## Request users' GitHub identity by redirect
 
 - @2021-09-25
-- First step of [Official Guide](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
-  - CORS problem on First step. [Solved by `YT`](https://www.youtube.com/watch?v=wcUdBgktd4s): The `GET` method is just redirect. CORS is not needed.
+- First step of [Official Guide](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps): 
+- CORS problem on First step. [Solved by `YT`](https://www.youtube.com/watch?v=wcUdBgktd4s): The `GET` method is just redirect. CORS is not needed.
 
 ## Redirect users back by GitHub
 
 - @2021-09-27
+- Second step of [Official Guide](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
 - The parameters can be overwritten with `redirect_uri` param, but it has to be [a subdome ](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps#redirect-urls).
 - "GitHub OAuth Apps cannot have multiple callback URLs, unlike GitHub Apps", origin: [Last line of Official Doc](https://docs.github.com/en/developers/apps/building-oauth-apps/creating-an-oauth-app) To solve this(for test), I redirect `snippethub.dev` back to `localhost` with `react-route-dom`.
 - Learned [`URL API` on MDN](https://developer.mozilla.org/en-US/docs/Web/API/URL_API), [`URLSearchParams` on MDN](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams).
@@ -25,6 +26,7 @@ The three steps in [Official Guide](https://docs.github.com/en/developers/apps/b
 ## Get user's access token
 
 - @2021-09-28
+- Third step of [Official Guide](https://docs.github.com/en/developers/apps/building-oauth-apps/authorizing-oauth-apps)
 - When talking to GF, I remembered a video of firebase doesn't have this problem. I'll try AWS one more day, then switch to firebase.
 - [`https://github.com/login/oauth/access_token` endpoint for creating an OAuth access token does not support CORS requests from Web applications.](https://stackoverflow.com/a/42150336/16223122) To solve this, I should setup an AWS API like [`TimoSolo`](https://stackoverflow.com/users/253096/timosolo) said.
 
@@ -36,4 +38,4 @@ The three steps in [Official Guide](https://docs.github.com/en/developers/apps/b
   2. I don't have WAF;
   3. I have `x-apigw-api-id` in the response header;
   4. The default endpoint is not disabled.
-- No question on `SO`, I formatted this H2 chapter and created one question.
+- No question on `SO`, I formatted this H2 chapter and created one [question on `SO`](https://stackoverflow.com/questions/69360815/getting-forbidden-in-api-gateway-domain-name).
