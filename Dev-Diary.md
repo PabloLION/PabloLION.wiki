@@ -3,6 +3,10 @@
 - This page contains short dev stories and hyperlinks to larger part of notes.
 - Ordered counter-chronologically.
 
+## 2021-09-20
+
+- [[Fire: Solve .firebaseapp.com works but .web.app fails|Firebase-Learning-Note#solve-firebaseappcom-works-but-webapp-fails]]
+
 ## 2021-09-28
 
 - [[GH OAuth: Get user's access token|GitHub-Learning-Note#get-users-access-token]]
