@@ -21,6 +21,7 @@ Moved to Side bar. [[_Sidebar]]
 | dev       | develope, developing |
 | dev deps  | dev dependencies     |
 | dev env   | dev environment      |
+| `Fire`    | Firebase / Firestore |
 | `GH`      | GitHub               |
 | prod mode | production mode      |
 | `SO`      | Stack Overflow       |
