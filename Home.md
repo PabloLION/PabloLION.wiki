@@ -22,6 +22,7 @@ Moved to Side bar. [[_Sidebar]]
 | dev deps  | dev dependencies     |
 | dev env   | dev environment      |
 | `Fire`    | Firebase / Firestore |
+| `fr`      | feature request      |
 | `GH`      | GitHub               |
 | prod mode | production mode      |
 | `SO`      | Stack Overflow       |
@@ -53,4 +54,4 @@ Please improve. I want to keep building my wiki here.
 [Re-use documentation => Modular Markdown for README.md to "include" instead of "link" to another file](https://github.com/isaacs/github/issues/471)
 - Keyboard shorcut button. At least let us(users) easily know this thing exists. **Type question mark(`Shift`+`/`), with no focused element on this page, if you have a US keyboard, and you'll see the pop-up.** [Someone create the feature request 8min before me](https://github.com/github/feedback/discussions/5890)
 - @2021-09-29
-- Backlink like [Obsidian](https://obsidian.md/), [Roam Research](https://roamresearch.com/), [vscode-markdown-notes](https://github.com/kortina/vscode-markdown-notes), or GitHub action(syntax like `close #NUM`). It is hard to edit a chapter name while keeping the links available. They should update automatically(with syntax `[[hyperlink|note#chapter]]`, or at least show reference.
+- Backlink like [Obsidian](https://obsidian.md/), [Roam Research](https://roamresearch.com/), [vscode-markdown-notes](https://github.com/kortina/vscode-markdown-notes), or GitHub action(syntax like `close #NUM`). It is hard to edit a chapter name while keeping the links available. They should update automatically(with syntax `[[hyperlink|note#chapter]]`, or at least show reference. [I made a `FR` here](https://github.com/github/feedback/discussions/5893)
