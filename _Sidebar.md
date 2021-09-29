@@ -7,4 +7,5 @@
   - [[Coding anecdotes]]
   - [[MUI (aka Material UI) learning note]]
   - [[GitHub Learning Note]]
+  - [[Firebase Learning Note]]
 - [[Structured Knowledge Base]]
