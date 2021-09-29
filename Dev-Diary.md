@@ -3,9 +3,11 @@
 - This page contains short dev stories and hyperlinks to larger part of notes.
 - Ordered counter-chronologically.
 
-## 2021-09-20
+## 2021-09-29
 
-- [[Fire: Solve .firebaseapp.com works but .web.app fails|Firebase-Learning-Note#solve-firebaseappcom-works-but-webapp-fails]]
+- [[Fire: Hosting .firebaseapp.com works but .web.app fails|Firebase-Learning-Note#hosting-firebaseappcom-works-but-webapp-fails]]
+- [[Fire: Aboout Offical documentation|Firebase-Learning-Note#firebase-documentation]]
+- [[Fire: No Firebase App Error with React + Webpack|Firebase-Learning-Note#no-firebase-app-error-with-react--webpack]]
 
 ## 2021-09-28
 
