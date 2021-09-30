@@ -2,6 +2,22 @@
 
 - This page contains short dev stories and hyperlinks to larger part of notes.
 - Ordered counter-chronologically.
+- Not modulized:
+  - GitHub Wiki 0920
+  - Redux 0921
+  - React Hook 0923
+  - ES6 0924
+  - Jest 0930
+  - Yarn 0930
+
+## 2021-09-30
+
+- Yarn: upgrade `npm upgrade --global yarn`
+- Jest 
+  - Jest was for React and Mocha for Node.js
+  - [This video](https://www.youtube.com/watch?v=7r4xVDI2vho&ab_channel=TraversyMedia) is not clipped, worse than the official doc.
+  - All `console.log` will be shown at the end of file, together. `console.log` will increase ~60ms execution time.
+  - [Mock Functions](https://jestjs.io/docs/mock-functions) called in `beforeEach()` in [Setup and Teardown](https://jestjs.io/docs/setup-teardown) will add `FUN.mock.calls.length` of each `test()`, not accumulative(the accumulative one is `FUN.mock.invocationCallOrder`. but by `beforeAll()` will not(no effect). The `jest.fn()` called outside `test()` will have `undefined` as `mock.result[0].value`.
 
 ## 2021-09-29
 
