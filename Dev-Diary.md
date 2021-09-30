@@ -1,6 +1,7 @@
 # Note of daily coding
 
-- This page contains short dev stories and hyperlinks to larger part of notes.
+- This page contains short dev stories and hyperlinks to larger part of notes. 
+- Only "hard to find on google" things are noted.
 - Ordered counter-chronologically.
 - Not modulized:
   - GitHub Wiki 0920
