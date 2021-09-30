@@ -1,3 +1,6 @@
+## Atwood's Law
+- In 2007, Jeff Atwood made the quote that was popularly referred to as Atwood's Law: “Any application that can be written in JavaScript, will eventually be written in JavaScript.” [Source:Wiki](https://en.wikipedia.org/wiki/Jeff_Atwood#:~:text=In%202007%2C%20Jeff%20Atwood%20made,eventually%20be%20written%20in%20JavaScript.%E2%80%9D&text=Atwood%20and%20others%20developed%20it,seemed%20to%20evolve%20since%201990.)
+
 ## Where do JS programmers work in Spain
 
 - @2021-09-30
