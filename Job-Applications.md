@@ -1,4 +1,4 @@
-# Refletions on applying job. 
+# Refletions & experience on applying job. 
 
 ## [Frontend][Fullstack]Connectly.ai 
 - @2021-09-31
