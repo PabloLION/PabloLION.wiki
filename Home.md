@@ -6,7 +6,8 @@ I moved here since 2021-09-14. This is still a test phase, I'm still looking for
 
 Large enter points:
 
-- [[Dev Diary|Dev-Diary]]
+- [[Dev Diary]]
+- [[Job Applications]]
 
 Most pages have counter-chronological order. But to make chapters has increasing difficulty(pre-requesit knowledge etc...), some pages are ordered chronologically.
 Moved to Side bar. [[_Sidebar]]
