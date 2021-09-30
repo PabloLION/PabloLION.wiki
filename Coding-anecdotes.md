@@ -1,4 +1,4 @@
-## Where do JS programmers work in Spain.
+## Where do JS programmers work in Spain
 
 - @2021-09-30
 ![@2021-09-31](https://user-images.githubusercontent.com/36828324/135386425-79db3df7-0f34-44a4-b216-fae5f0f88ef2.png)
@@ -13,7 +13,7 @@
   > Distributed objects technology works by intercepting calls to distributed objects and executing system code which carries out the process of locating objects and sending data and execution instructions. All this is carried out ‘under the bonnet’ with the programmer not being forced to include communication code. The architecture of a distributed objects system is shown in Figure 2. Here, a number of objects spread around a collection of computers communicate by invoking methods, all data transfer being carried out by means of arguments to the method calls which correspond to the messages.
   > [source](https://www.open.edu/openlearn/science-maths-technology/computing-and-ict/systems-computer/distributed-paradigms/content-section-3.1) > ![distributed objects architecture](https://www.open.edu/openlearn/ocw/pluginfile.php/70301/mod_oucontent/oucontent/536/4f2d983c/66461a7f/m879_1_002i.jpg)
 
-## `Array.prototype.flat()` is not called `flatten` for [mootools](https://mootools.net/).
+## `Array.prototype.flat()` is not called `flatten` for [mootools](https://mootools.net/)
 
 - @2021-09-20
 - [Chrome Discussion](https://developers.google.com/web/updates/2018/03/smooshgate)
