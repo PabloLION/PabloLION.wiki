@@ -4,7 +4,7 @@
 - Only "hard to find on google" things are noted.
 - Ordered counter-chronologically.
 - Not modulized:
-  - GitHub Wiki 0920
+  - GitHub Wiki 0920 1003
   - Redux 0921
   - React Hook 0923
   - ES6 0924
@@ -14,6 +14,7 @@
 ## 2021-10-03
 
 - [[Test realtime DB with jest|Firebase Learning Note#testrealtime db with jest]]
+- GitHub Wiki: Internal link like `[[]]` can use on both title and chapter name with/without `-`(dash)
 
 ## 2021-09-30
 
