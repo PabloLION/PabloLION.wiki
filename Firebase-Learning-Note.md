@@ -23,3 +23,13 @@
   1. Modularize the `initializeApp` in one file(`initFire` for me) and export anything(doesn't have to be `app`)
   2. Import & Export before first usage of `getApp()`(methods like `getAuth()` will call it),
   3. In this way, after Webpack it will still run first. (ES6 `export {app} from "./initFire"`)
+
+## Test realtime DB with jest
+
+- @2021-10-03
+- Use **RD** for `realtime DB` in this chapter
+- Don't forget to add `return` for async test
+- The `set(Ref)` will reject on permission deny (not meeting the validation/authorization rules)
+- Use `goOffline(Database)` to disconnect, in afterAll to avoid the error `A worker process has failed to exit gracefully and has been force exited. This is likely caused by tests leaking due to improper teardown. Try running with --detectOpenHandles to find leaks`
+- Import from bundle `firebase`, not `@firebase`, it's for supporting `firebase` for now (found on npm)
+- No need to explicitly create instance in `.test.ts`, it seems will run all written code(unused var/import) without chunking/bundling
