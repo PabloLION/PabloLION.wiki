@@ -13,7 +13,7 @@
 
 ## 2021-10-04
 
-- Jest: `toThrow()` metohd accept `regex|string|Error|<error class>`. When passing a `string`, it will only check if "error message includes the substring" [More detailed on Offical Doc](https://jestjs.io/docs/expect#tothrowerror)
+- Jest: `toThrow()` metohd accept `regex|string|Error|<error class>`. When passing a `string`, it will only check if "error message includes the substring". To make it a exact match, use `Error(<string>)`. [More detailed on Offical Doc](https://jestjs.io/docs/expect#tothrowerror)
 
 ## 2021-10-03
 
