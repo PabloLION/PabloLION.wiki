@@ -8,13 +8,17 @@
   - Redux 0921
   - React Hook 0923
   - ES6 0924
-  - Jest 0930
+  - Jest 0930 1004
   - Yarn 0930
+
+## 2021-10-04
+
+- Jest: `toThrow()` metohd accept `regex|string|Error|<error class>`. When passing a `string`, it will only check if "error message includes the substring" [More detailed on Offical Doc](https://jestjs.io/docs/expect#tothrowerror)
 
 ## 2021-10-03
 
 - [[Test realtime DB with jest|Firebase Learning Note#testrealtime db with jest]]
-- GitHub Wiki: Internal link like `[[]]` can use on both title and chapter name with/without `-`(dash)
+- GitHub Wiki: Internal link like `[[]]` can use on both title and chapter name with/without `-`(dash). E.g. last line.
 
 ## 2021-09-30
 
