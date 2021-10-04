@@ -10,11 +10,13 @@
   - ES6 0924
   - Jest 0930 1004
   - Yarn 0930
+  - TypeScript 1004
 
 ## 2021-10-04
 
 - Jest: `toThrow()` metohd accept `regex|string|Error|<error class>`. When passing a `string`, it will only check if "error message includes the substring". To make it a exact match, use `Error(<string>)`. [More detailed on Offical Doc](https://jestjs.io/docs/expect#tothrowerror)
 - Jest: suppresing `console.warn` `jest.spyOn(console, 'warn').mockImplementation(() => {});` (from [answer on `SO`](https://stackoverflow.com/a/58717352/16223122)), [offical doc](https://jestjs.io/docs/jest-object#jestspyonobject-methodname)
+- TypeScript: With `Exclude<keyof typeof CUSTOMIZED_CLASS, "prototype">` can get all `static` propeties. `Exclude<>` here is new for me. 
 
 ## 2021-10-03
 
