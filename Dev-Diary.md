@@ -7,7 +7,7 @@
   - GitHub Wiki 0920 1003
   - Redux 0921
   - React Hook 0923
-  - ES6 0924
+  - ES6 0924 1004
   - Jest 0930 1004
   - Yarn 0930
   - TypeScript 1004
@@ -18,6 +18,7 @@
 - Jest: suppresing `console.warn` `jest.spyOn(console, 'warn').mockImplementation(() => {});` (from [answer on `SO`](https://stackoverflow.com/a/58717352/16223122)), [offical doc](https://jestjs.io/docs/jest-object#jestspyonobject-methodname)
 - Jest: My jest didnt throw error because in `catch(error){}` I threw `Error`, not `error`. To avoid this "invisible" typo error, always prefer using `err`. (90min)
 - TypeScript: With `Exclude<keyof typeof CUSTOMIZED_CLASS, "prototype">` can get all `static` propeties. `Exclude<>` here is new for me. 
+- ES6: class inheritence `class B extends A` needs to call `super()` and the return value of `A.constructor()` is in `B.this`.
 
 ## 2021-10-03
 
