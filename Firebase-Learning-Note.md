@@ -1,5 +1,12 @@
 # Switch to Firebase
 
+## Realtime Database Rules
+
+- @2021-10-04
+- [Quick guide](https://firebase.google.com/docs/database/security/rules-conditions)
+- [Full API](https://firebase.google.com/docs/reference/security/database)
+- PATH:In `ref()`, for the string parameter `path`, value `\PATH\`, `\PATH`, `PATH\`, `PATH` are the same.
+
 ## Hosting `.firebaseapp.com` works but `.web.app` fails
 
 - @2021-09-29
