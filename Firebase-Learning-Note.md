@@ -1,5 +1,11 @@
 # Switch to Firebase
 
+## Errors
+
+- @2021-10-05
+- [FirebaseError](https://firebase.google.com/docs/reference/js/v8/firebase.FirebaseError)
+- [Auth Error codes](https://firebase.google.com/docs/reference/js/auth.md#autherrorcodes)
+
 ## Realtime Database Rules
 
 - @2021-10-04
