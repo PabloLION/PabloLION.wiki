@@ -1,18 +1,5 @@
 # Switch to Firebase
 
-## Errors
-
-- @2021-10-05
-- [FirebaseError](https://firebase.google.com/docs/reference/js/v8/firebase.FirebaseError)
-- [Auth Error codes](https://firebase.google.com/docs/reference/js/auth.md#autherrorcodes)
-
-## Realtime Database Rules
-
-- @2021-10-04
-- [Quick guide](https://firebase.google.com/docs/database/security/rules-conditions)
-- [Full API](https://firebase.google.com/docs/reference/security/database)
-- PATH:In `ref()`, for the string parameter `path`, value `\PATH\`, `\PATH`, `PATH\`, `PATH` are the same.
-
 ## Hosting `.firebaseapp.com` works but `.web.app` fails
 
 - @2021-09-29
@@ -46,3 +33,16 @@
 - Use `goOffline(Database)` to disconnect, in afterAll to avoid the error `A worker process has failed to exit gracefully and has been force exited. This is likely caused by tests leaking due to improper teardown. Try running with --detectOpenHandles to find leaks`
 - Import from bundle `firebase`, not `@firebase`, it's for supporting `firebase` for now (found on npm)
 - No need to explicitly create instance in `.test.ts`, it seems will run all written code(unused var/import) without chunking/bundling
+
+## Realtime Database Rules
+
+- @2021-10-04
+- [Quick guide](https://firebase.google.com/docs/database/security/rules-conditions)
+- [Full API](https://firebase.google.com/docs/reference/security/database)
+- PATH:In `ref()`, for the string parameter `path`, value `\PATH\`, `\PATH`, `PATH\`, `PATH` are the same.
+
+## Error Handling
+
+- @2021-10-05
+- [FirebaseError](https://firebase.google.com/docs/reference/js/v8/firebase.FirebaseError)
+- [Auth Error codes](https://firebase.google.com/docs/reference/js/auth.md#autherrorcodes)
