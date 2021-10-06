@@ -17,21 +17,24 @@ Moved to Side bar. [[_Sidebar]]
 - Title case + `.` like `Abbr.` for non-frequently used words
 - small case like `dev` for frequently used words
 
-| Abbr.     | Meaning              |
-| :-------- | :------------------- |
-| Abbr.     | Abbreviation(s)      |
-| AST       | Abstract Syntax Tree |
-| Attr.     | Attribute(s)         |
-| AWS       | Amazon Web Service   |
-| dev       | develope, developing |
-| dev deps  | dev dependencies     |
-| dev env   | dev environment      |
-| `Fire`    | Firebase / Firestore |
-| `fr`      | feature request      |
-| `GH`      | GitHub               |
-| prod mode | production mode      |
-| `SO`      | Stack Overflow       |
-| `YT`      | YouTube              |
+| Abbr.     | Meaning                      |
+| :-------- | :--------------------------- |
+| Abbr.     | Abbreviation(s)              |
+| AST       | Abstract Syntax Tree         |
+| Attr.     | Attribute(s)                 |
+| AWS       | Amazon Web Service           |
+| dev       | develope, developing         |
+| dev deps  | dev dependencies             |
+| dev env   | dev environment              |
+| `Fire`    | Firebase / Firestore         |
+| `fr`      | feature request              |
+| MRE       | minimal reproducible example |
+| MWE       | minimal working example      |
+| `GH`      | GitHub                       |
+| prod mode | production mode              |
+| `SO`      | Stack Overflow               |
+| `YT`      | YouTube                      |
+
 
 
 ## My Name Space
