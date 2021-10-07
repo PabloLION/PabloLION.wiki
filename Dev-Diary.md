@@ -3,14 +3,24 @@
 - This page contains short dev stories and hyperlinks to larger part of notes. 
 - Only "hard to find on google" things are noted.
 - Ordered counter-chronologically.
-- Not modulized:
-  - GitHub Wiki 0920 1003
+- Not modularized:
+  - GitHub Wiki 0920 1003 1006
   - Redux 0921
   - React Hook 0923
   - ES6 0924 1004
   - Jest 0930 1004
   - Yarn 0930
   - TypeScript 1004
+- Not solved
+  - 20211006
+
+## 2021-10-06
+
+- [ ] [[MUI: 5.0.2 Question bundle on ButtonGroup and IconButton|MUI-(aka-Material-UI)-learning-note#question-howwhy-does-the-props-affects-the-style-on-buttongroup-and-iconbutton]]
+
+## 2021-10-05
+
+- [[Firebase: Error Handling|Firebase-Learning-Note#error-handling]]
 
 ## 2021-10-04
 
@@ -90,7 +100,7 @@
 - [[MUI: migrate to V5|MUI-(aka-Material-UI)-learning-note#migration-from-v4-to-v5]]
 - GitHub Wiki
   - Cannot embed video. [Best work-around so far I'v seen](https://stackoverflow.com/a/14945782/16223122) is to add a video screen shot with hyperlink refering to the video address.
-  - Had to use <code>\`</code>, `GH` Doesn't support <code>\`</code> nor <code>\<pre\></code> nor <code>\<code\></code> tag in internal link `[[]]`
+  - Had to use `<code/>`tag to quote <code>\`</code>(backtick character), `GH` Doesn't support <code>\`</code> nor <code>\<pre\></code> nor <code>\<code\></code> tag in internal link `[[]]`
   - Cannot import an `MD` to another. Best work-around: link wiki page of same repo: <code>../../wiki</code> reason here: [`github/markup#346`](https://github.com/github/markup/issues/346) and [`github/markup#172`](https://github.com/github/markup/issues/172#issuecomment-33241601).
 - [[MUI: Fix Clicking Ripple Effect only half width|MUI-(aka-Material-UI)-learning-note#fix-clicking-ripple-effect-only-half-width]]
 
