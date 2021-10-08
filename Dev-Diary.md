@@ -5,18 +5,32 @@
 - Ordered counter-chronologically.
 - Not modularized:
   - GitHub Wiki 0920 1003 1006
+  - GitHub Pages 1007
   - Redux 0921
   - React Hook 0923
   - ES6 0924 1004
   - Jest 0930 1004
   - Yarn 0930
   - TypeScript 1004
-- Not solved
-  - 20211006
+  - Online Sandbox 1008
+
+## 2021-10-08
+
+- Online Sandbox: Testing Stackblitz and CodeSandbox. 
+  - Stackblitz is much faster but the package can only be imported from its own NPManager.
+  - CodeSandbox can add [preview packages](https://github.com/mui-org/material-ui/pull/28645#issuecomment-935444237)
+
+## 2021-10-07
+
+- GitHub Pages: 
+  - Hosted a [MWE with GitHub Pages](https://github.com/Pablion/pablion-questions/)
+  - CRA has [Advanced Configuration](https://create-react-app.dev/docs/advanced-configuration/), like changing `PORT` and `GENERATE_SOURCEMAP`
+  - CRA needs extra settings to [Build GitHub Pages for Relative Paths](https://create-react-app.dev/docs/deployment/) like "https://pablion.github.io/pablion-questions/". In the same page, there are also chapters about hosting on GitHub and Firebase.
+  - For SPA redirect, [repo rafgraph/spa-github-pages](https://github.com/rafgraph/spa-github-pages) is very useful
 
 ## 2021-10-06
 
-- [ ] [[MUI: 5.0.2 Question bundle on ButtonGroup and IconButton|MUI-(aka-Material-UI)-learning-note#question-howwhy-does-the-props-affects-the-style-on-buttongroup-and-iconbutton]]
+- [[MUI: 5.0.2 Question bundle on ButtonGroup and IconButton|MUI-(aka-Material-UI)-learning-note#question-howwhy-does-the-props-affects-the-style-on-buttongroup-and-iconbutton]]
 
 ## 2021-10-05
 
