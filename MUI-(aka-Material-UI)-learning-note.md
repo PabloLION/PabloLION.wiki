@@ -48,17 +48,33 @@
 - @2021-09-23
 - [override `MuiOutlinedInput` style](https://github.com/mui-org/material-ui/issues/283#issuecomment-848309052), in MUIv5 it is like [this answer from me](https://github.com/mui-org/material-ui/issues/283#issuecomment-925484837)
 
-## Question: How/Why does the props affects the style on `ButtonGroup` and `IconButton`?
+## How does `ButtonGroup` works, with `IconButton` and `Button`?
 
 - @2021-10-06
-- [ ] Solve this question
-- [ ]
-- [x] Property `href` changes the right border of element.
-      Reason: If <code>href</code> is defined, an a element will be used as the root node. See [official doc](https://mui.com/api/button/#props). Wrapping element will change to `<a />`.
-- [ ] Modularizing `IconButton` changes color of element.
-- [ ] Passing empty props changes color of element.
-- [ ] When all IconButton-s are on one side, the hover background of last IconButton will change.
-- [ ] `IconButton` (both MUI original and customized) in `ButtonGroup` will cause two `Error/Warning`-s:
-- [MWE page](https://pablion.github.io/pablion-questions/MUI_PCS) hosted with `GH` Pages.
-- Asked [part of this question on `SO`](https://stackoverflow.com/questions/69485887/why-passing-empty-props-changes-color-of-element)
-- Create an [issue](https://github.com/mui-org/material-ui/issues/28899) on [MUI official repo](https://github.com/mui-org/material-ui).
+- The [`React.cloneElement()` function](https://github.com/mui-org/material-ui/blob/ea22ca9c340f01c3510a60285a9564edcbd2fcc2/packages/mui-material/src/ButtonGroup/ButtonGroup.js#L227-L237) will pass `props` to children. The modularized `IconButton` needs to receive it properly. Three effects of this:
+
+  1.  Modularizing `IconButton` changes color and hover background shape of element.
+  2.  Passing empty props changes the `Button` color and border shape in `ButtonGroup`.
+  3.  `IconButton` (both MUI original and customized) in `ButtonGroup` will cause two
+  <details> <summary>Error/Warning </summary>
+
+  Warning: React does not recognize the `disableElevation` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `fullwidth` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+
+  Warning: React does not recognize the `disableElevation` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `disableelevation` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+
+  </details>
+
+  [Asked and answered on `SO`](https://stackoverflow.com/questions/69485887/passing-empty-props-changes-the-button-color-in-buttongroup)
+
+- The styling for the border is using `:not(:last-of-type)`(guess: on `<button>`).
+
+  - `IconButton` have root node of `<button>`.
+  - In `Button`, if `href` is defined, an `<a>` element will be used as the root node (otherwise a `<button>`), said in [official doc](https://mui.com/api/button/#props).
+
+  - This explains these two questions:
+    1. Property `href` changes the right border of element. [Asked and answered on `SO`](https://stackoverflow.com/questions/69488393/button-in-buttongroup-href-property-changes-right-border)
+    2. When all `IconButton`-s are on one side, the hover background shape of last `IconButton` will change.
+
+- [Deprecated][mwe page](https://pablion.github.io/pablion-questions/MUI_PCS) hosted with `GH` Pages.
+- [Deprecated] Created an [issue](https://github.com/mui-org/material-ui/issues/28899) on [MUI official repo](https://github.com/mui-org/material-ui).
+- This is fixed by the PR [MUI#28645](https://github.com/mui-org/material-ui/pull/28645)
