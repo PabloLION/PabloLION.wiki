@@ -23,6 +23,7 @@ Moved to Side bar. [[_Sidebar]]
 | AST       | Abstract Syntax Tree         |
 | Attr.     | Attribute(s)                 |
 | AWS       | Amazon Web Service           |
+| CRA       | Create React App (npx)       |
 | dev       | develope, developing         |
 | dev deps  | dev dependencies             |
 | dev env   | dev environment              |
