@@ -72,8 +72,8 @@
   - In `Button`, if `href` is defined, an `<a>` element will be used as the root node (otherwise a `<button>`), said in [official doc](https://mui.com/api/button/#props).
 
   - This explains these two questions:
-    1. Property `href` changes the right border of element. [Asked and answered on `SO`](https://stackoverflow.com/questions/69488393/button-in-buttongroup-href-property-changes-right-border)
-    2. When all `IconButton`-s are on one side, the hover background shape of last `IconButton` will change.
+    1. Property `href` changes the right border of element, because it changes the `<button>` to a `<a>`[Asked and answered on `SO`](https://stackoverflow.com/questions/69488393/button-in-buttongroup-href-property-changes-right-border)
+    2. When all `IconButton`-s are on one side, other `<Button>`-s have `href` property, the hover background shape of last `IconButton` will change, because this would change the result of `:not(:last-of-type)` CSS query on `<button>`-s. 
 
 - [Deprecated][mwe page](https://pablion.github.io/pablion-questions/MUI_PCS) hosted with `GH` Pages.
 - [Deprecated] Created an [issue](https://github.com/mui-org/material-ui/issues/28899) on [MUI official repo](https://github.com/mui-org/material-ui).
