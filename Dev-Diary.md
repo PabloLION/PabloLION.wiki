@@ -6,6 +6,7 @@
 - Not modularized:
   - GitHub Wiki 0920 1003 1006
   - GitHub Pages 1007
+  - GitHub Action 1010
   - Redux 0921
   - React Hook 0923
   - ES6 0924 1004
@@ -17,6 +18,8 @@
 ## 2021-10-10
 
 - [[Firebase: Issue on AuthError interface|Firebase-Learning-Note#issue-on-autherror-interface]]
+- GitHub Action: Can't solve error /bin/sh: 1: react-scripts: not found
+
 ## 2021-10-08
 
 - Online Sandbox: Testing Stackblitz and CodeSandbox. 
