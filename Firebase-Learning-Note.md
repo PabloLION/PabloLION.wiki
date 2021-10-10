@@ -47,7 +47,7 @@
 - [FirebaseError](https://firebase.google.com/docs/reference/js/v8/firebase.FirebaseError)
 - [Auth Error codes](https://firebase.google.com/docs/reference/js/auth.md#autherrorcodes)
 
-## Error on Error Type
+## Issue on `AuthError` interface
 
 - @2021-10-10
 - "firebase": "^9.1.2" with TypeScript
