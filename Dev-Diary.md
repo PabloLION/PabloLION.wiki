@@ -14,6 +14,9 @@
   - TypeScript 1004
   - Online Sandbox 1008
 
+## 2021-10-10
+
+- [[Firebase: Issue on AuthError interface|Firebase-Learning-Note#issue-on-autherror-interface]]
 ## 2021-10-08
 
 - Online Sandbox: Testing Stackblitz and CodeSandbox. 
