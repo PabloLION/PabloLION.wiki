@@ -46,3 +46,11 @@
 - @2021-10-05
 - [FirebaseError](https://firebase.google.com/docs/reference/js/v8/firebase.FirebaseError)
 - [Auth Error codes](https://firebase.google.com/docs/reference/js/auth.md#autherrorcodes)
+
+## Error on Error Type
+
+- @2021-10-10
+- "firebase": "^9.1.2" with TypeScript
+- The `AuthError` with error code `AuthErrorCodes.NEED_CONFIRMATION === "auth/account-exists-with-different-credential"` has doesn't has `AuthError` props(`appName, email, _tokenResponse`) on [Official Doc](https://firebase.google.com/docs/reference/js/auth.autherror)
+- Two files in `node_modules\@firebase\`: `auth\dist\auth-public.d.ts` and `util\dist\src\errors.d.ts` indicate that either the `AuthError` is not correctly extended, or the `AuthError` get from `signInWithPopup()` method is incorrectly structured. I think it is the first one.
+- Created [an issue](https://github.com/firebase/firebase-js-sdk/issues/5599) and [a PR](https://github.com/firebase/firebase-js-sdk/pull/5600) on [Firebase JS Official Repo](https://github.com/firebase/firebase-js-sdk)
