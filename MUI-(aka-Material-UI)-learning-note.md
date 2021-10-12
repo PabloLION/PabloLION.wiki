@@ -96,7 +96,7 @@
   - `escape()` and `unescape()` are [not necessary, just less length](https://stackoverflow.com/a/57713220/16223122).
 - Didn't try [`dangerouslySetInnerHTML`](https://reactjs.org/docs/dom-elements.html#dangerouslysetinnerhtml) for the danger.
 
-## `<IconButton >` does not extend `<Button>`
+## `<IconButton>` does not extend `<Button>`
 
 - @2021-10-12
 - Easy to check on [`<IconButton >` API](https://mui.com/api/icon-button/), that it inherits `<ButtonBase>`.
