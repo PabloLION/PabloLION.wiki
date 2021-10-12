@@ -12,8 +12,24 @@
   - ES6 0924 1004
   - Jest 0930 1004
   - Yarn 0930
-  - TypeScript 1004
+  - TypeScript 1004 20211012
   - Online Sandbox 1008
+  - Web 20211012 
+
+## 2021-10-12
+
+[[MUI: <IconButton> does not extend <Button>|MUI-(aka-Material-UI)-learning-note#iconbutton-does-not-extend-button]]
+- TS: PR#5600 on firebase-js-sdk
+  - @2021-10-12
+  - [URL of PR#5600](https://github.com/firebase/firebase-js-sdk/pull/5600)
+  - In the context of a type for property of an interface, `extends` cannot be used. The `&`(intersection) operator has same effect.
+  - There is not requirement in typescript for an exact match between the implementing class field and the interface field.([origin](https://stackoverflow.com/questions/55137866/why-is-this-extra-property-allowed-on-my-typescript-object/55138263#55138263))
+  - [ ] Read [Type theory](https://en.wikipedia.org/wiki/Type_theory)
+- Web: Good article about [URI URL URN IRI URC](https://renenyffenegger.ch/notes/development/web/URI-URL-URN-IRI-URC/)
+
+## 2021-10-11
+
+[[MUI: Import svg from DiceBear Jdenticon API|MUI-(aka-Material-UI)-learning-note#import-svg-from-dicebear-jdenticon-api]]
 
 ## 2021-10-10
 
