@@ -79,3 +79,25 @@
 - [Deprecated] Created an [issue](https://github.com/mui-org/material-ui/issues/28899) on [MUI official repo](https://github.com/mui-org/material-ui).
 - This is fixed by the PR [MUI#28645](https://github.com/mui-org/material-ui/pull/28645)
 - New [MWE for MUI#28645](https://codesandbox.io/s/mui-28645-k45s7?file=/src/MUI28645.tsx)
+
+## Import svg from DiceBear Jdenticon API
+
+- @2021-10-11
+- Selected style [`jdenticon` from `DiceBear`](https://avatars.dicebear.com/styles/jdenticon)
+- Correct way of implementing it: use `<img>` with `base64` full answer on `SO`: ([the answer that I finally used](https://stackoverflow.com/questions/44900569/turning-an-svg-string-into-an-image-in-a-react-component))
+- `<SvgIcon>` is not the way of using an svg with multiple `<path>`, not with children nor with component `<SvgIcon children={jdenticon} />`. It seems to be used for imported `svg` or with `<path>` info, [explained here](https://stackoverflow.com/questions/38510443/how-to-use-an-svg-file-in-a-svgicon-in-material-ui) and [official document](https://mui.com/api/svg-icon/).
+- `<Icon>` like in [this answer](https://stackoverflow.com/questions/38510443/how-to-use-an-svg-file-in-a-svgicon-in-material-ui) is not very useful, adding only 2 props `color` and `fontSize`([see API](https://mui.com/api/icon/#main-content)).
+- The `<svg>` tag can be rendered while `new DOMParser().parseFromString(UTF8SvgTagString, "image/svg+xml")` can't, at least not for `<svg>` like [this one with multi-path](https://avatars.dicebear.com/api/jdenticon/seed.svg). [Method from `SO`](https://stackoverflow.com/questions/52964997/react-import-svg-inline-from-url)
+- `fetch()` will return a response with type `ReadableStream`. To get the data inside, use `.then(res=>res.text())` or other methods (like `.body()`)
+- Try with `DiceBear` NPM
+- `Buffer` and `base64` src:
+  - Buffer can be created from both `latin1` and `utf8`. (tested myself)
+  - [`btoa()`](https://developer.mozilla.org/en-US/docs/Web/API/btoa) and `new Buffer()` are deprecated. Now use `Buffer.from().toString('base64')` ([partially credit](https://stackabuse.com/encoding-and-decoding-base64-strings-in-node-js/)). Just see that it is written in [the answer that I finally used](https://stackoverflow.com/questions/44900569/turning-an-svg-string-into-an-image-in-a-react-component).
+  - `escape()` and `unescape()` are [not necessary, just less length](https://stackoverflow.com/a/57713220/16223122).
+- Didn't try [`dangerouslySetInnerHTML`](https://reactjs.org/docs/dom-elements.html#dangerouslysetinnerhtml) for the danger.
+
+## `<IconButton >` does not extend `<Button>`
+
+- @2021-10-12
+- Easy to check on [`<IconButton >` API](https://mui.com/api/icon-button/), that it inherits `<ButtonBase>`.
+- Thought it wrong all the time including in comments of [MUI-PR#28645](https://github.com/mui-org/material-ui/pull/28645)
