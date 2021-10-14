@@ -8,7 +8,7 @@
   - GitHub Pages 1007
   - GitHub Action 1010
   - Redux 0921
-  - React Hook 0923
+  - React Hook 0923 1014
   - ES6 0924 1004
   - Jest 0930 1004
   - Yarn 0930
@@ -16,9 +16,16 @@
   - Online Sandbox 1008
   - Web 20211012 
 
+## 2021-10-13
+
+- React Hook 
+  - Calling useSelector, even for unused var, will cause a render.
+  - Customized hook cannot pass status, unless other status hooks like `useLocalStorage()`, `useContext()` are called.
+
 ## 2021-10-12
 
-[[MUI: <IconButton> does not extend <Button>|MUI-(aka-Material-UI)-learning-note#iconbutton-does-not-extend-button]]
+- [[MUI: <IconButton> does not extend <Button>|MUI-(aka-Material-UI)-learning-note#iconbutton-does-not-extend-button]]
+
 - TS: PR#5600 on firebase-js-sdk
   - @2021-10-12
   - [URL of PR#5600](https://github.com/firebase/firebase-js-sdk/pull/5600)
@@ -29,7 +36,7 @@
 
 ## 2021-10-11
 
-[[MUI: Import svg from DiceBear Jdenticon API|MUI-(aka-Material-UI)-learning-note#import-svg-from-dicebear-jdenticon-api]]
+- [[MUI: Import svg from DiceBear Jdenticon API|MUI-(aka-Material-UI)-learning-note#import-svg-from-dicebear-jdenticon-api]]
 
 ## 2021-10-10
 
