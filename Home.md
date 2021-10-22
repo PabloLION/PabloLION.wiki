@@ -29,12 +29,16 @@ Moved to Side bar. [[_Sidebar]]
 | dev env   | dev environment              |
 | `Fire`    | Firebase / Firestore         |
 | `fr`      | feature request              |
+| `GH`      | GitHub                       |
 | MRE       | minimal reproducible example |
 | MWE       | minimal working example      |
-| `GH`      | GitHub                       |
 | prod mode | production mode              |
+| PWA       | Progressive Web Apps         |
 | `SO`      | Stack Overflow               |
+| SPA       | Single Page Application      |
 | `YT`      | YouTube                      |
+
+- [Why PWA != SPA](https://www.simicart.com/blog/pwa-vs-spa/#Single_Page_Applications_SPAs)
 
 
 
