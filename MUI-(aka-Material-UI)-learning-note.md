@@ -101,3 +101,45 @@
 - @2021-10-12
 - Easy to check on [`<IconButton >` API](https://mui.com/api/icon-button/), that it inherits `<ButtonBase>`.
 - Thought it wrong all the time including in comments of [MUI-PR#28645](https://github.com/mui-org/material-ui/pull/28645)
+
+## Custom attributes with Typescript
+
+- @2021-10-21
+- Use a `-`(dash) in the component, [from `SO`](https://stackoverflow.com/questions/48818162/how-do-i-get-the-typescript-engine-to-allow-custom-html-attributes-in-jsx)
+- The prefix doesn't have to be `data-` (for `div` it works)
+
+## Custom hook with class component
+
+- @2021-10-21
+- It is easy to apply but seems not in official doc, [from `SO`](https://stackoverflow.com/a/54227055/16223122)
+- [This page for typescript](https://medium.com/@jrwebdev/react-higher-order-component-patterns-in-typescript-42278f7590fb) shows how to do the enhancers HOC clearly.
+- [ ] Tried to extend a class with the HOC and I don't know how to do it.
+
+```TS
+// React Hook "useNotYet" cannot be called in a class component.
+export class NotYetComponent<P = {}, S = {}, SS = any>
+  extends Component<P,S,SS> {
+  notYet; constructor(props: P) {
+  super(props);
+  this.notYet = useNotYet();
+  }
+}
+// TS Error
+class NotYetComponent<P = {}, S = {}, SS = any> extends Component<P & { notYet: () => void }, S, SS> {}
+class SearchField extends React.Component<{} & { notYet: () => void }, {}> {}
+class NotYetComponent<P, S, SS> extends Component<P, S, SS> {}
+const ExportedNotYetComponent = withNotYet(NotYetComponent);
+export { ExportedNotYetComponent as NotYetComponent };
+```
+
+### Set attribute of a MUI component
+
+- @2021-10-21
+- Wrap it as a new component, like this (props goes last to overwrite, sx needs merge.)
+
+```TS
+function OLButton(props: ButtonProps) {
+  return <Button variant="outlined" size="large" {...props} />;
+}
+```
+
