@@ -8,13 +8,33 @@
   - GitHub Pages 1007
   - GitHub Action 1010
   - Redux 0921
-  - React Hook 0923 1014
-  - ES6 0924 1004
+  - React Hook 0923 1013 1018
+  - ES6 0924 1004 1021
   - Jest 0930 1004
   - Yarn 0930
   - TypeScript 1004 20211012
   - Online Sandbox 1008
   - Web 20211012 
+  - CSS 1016
+  - HTML 1021
+
+## 2021-10-21
+
+- HTML: For `img` tag `src` attr, it's not needed to fetch an SVG then encode it with `base64`. Just put the URI in `src`.
+- JS: `Object.assign()` will change first var.
+- MUI
+  - [[MUI: Custom attributes with Typescript|MUI-(aka-Material-UI)-learning-note#Custom attributes with Typescript]]
+  - [[MUI: Custom hook with class component|MUI-(aka-Material-UI)-learning-note#Custom hook with class component]]
+  - [[MUI: Set attribute of a MUI component|MUI-(aka-Material-UI)-learning-note#Set attribute of a MUI component]]
+- Adding a lot of pages since 2021-10-14. Nothing special to note since they are all in `commits`.
+
+## 2021-10-18
+
+- React Hook: Using setState for a JSX.Element might cause a long execution time, hence cause a memory leak.
+
+## 2021-10-16
+
+- CSS: Shortest way to set a circle button is to set `border-radius` to a large non-percentage value (from https://stackoverflow.com/questions/29966499/border-radius-in-percentage-and-pixels-px-or-em/69492375#69492375)
 
 ## 2021-10-13
 
