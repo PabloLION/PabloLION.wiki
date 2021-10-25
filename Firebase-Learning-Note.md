@@ -54,3 +54,32 @@
 - The `AuthError` with error code `AuthErrorCodes.NEED_CONFIRMATION === "auth/account-exists-with-different-credential"` has doesn't has `AuthError` props(`appName, email, _tokenResponse`) on [Official Doc](https://firebase.google.com/docs/reference/js/auth.autherror)
 - Two files in `node_modules\@firebase\`: `auth\dist\auth-public.d.ts` and `util\dist\src\errors.d.ts` indicate that either the `AuthError` is not correctly extended, or the `AuthError` get from `signInWithPopup()` method is incorrectly structured. I think it is the first one.
 - Created [an issue](https://github.com/firebase/firebase-js-sdk/issues/5599) and [a PR](https://github.com/firebase/firebase-js-sdk/pull/5600) on [Firebase JS Official Repo](https://github.com/firebase/firebase-js-sdk)
+
+## Firebase Local Emulator Suite
+
+- @2021-10-24
+- Command `firebase emulators:start` don't have to run on the top level folder (which has subfolder `function`). Running inside `function` folder has same effect.
+- To test database, firestore, etc. Needs to configure it in `firebase init emulators`. Otherwise the cloud function will run with prod env.
+
+## Firebase API key security
+
+- @2021-10-24
+- The environment variable in `.env` is not hidden. It's possible to see them in source code.
+  For example: I searched [a random firebase based app](https://rebirthfromtheashes.com/) on [awwwards.com](https://www.awwwards.com/websites/firebase/) and found their API key
+  <details>
+  <summary>App param of rebirth-from-the-ashes</summary>
+  initializeApp({
+  apiKey: "AIzaSyBE8OS5wnsgMGoySEgB7ShY8Jog5Z2S*\*\*first-three-capital-letters-in-week-in-spanish",
+  authDomain: "rebirth-from-the-ashes.firebaseapp.com",
+  projectId: "rebirth-from-the-ashes",
+  storageBucket: "rebirth-from-the-ashes.appspot.com",
+  messagingSenderId: "203993697*6!+6",
+  appId: "1:20399369730:web:11099e26c37cdae998011*second-lowercase-letter",
+  measurementId: "G-LT6R02TJK*letter-for-three"
+  })
+  </details>
+
+- We can see firebase API key in `main.*.chunk.js` created by `CRA`.
+- For security, we can [Regenerate Web API key of Google Firebase](https://stackoverflow.com/questions/44838881/regenerate-web-api-key-of-google-firebase)
+- We can restrict the origin websites allowed to use the firebase app in [Google Cloud Platform](https://console.cloud.google.com/apis/credentials). In this way even knowing API key, there won't be much damage.
+
