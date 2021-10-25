@@ -18,6 +18,12 @@
   - CSS 1016
   - HTML 1021
 
+## 2021-10-24
+
+- [ ] VSCode: why VS code cannot format `main.*.chunk.js` while chrome can (with pretty print)?
+- [[Firebase Local Emulator Suite|Firebase-Learning-Note#firebase-local-emulator-suite]]
+- [[Firebase API key security|Firebase-Learning-Note#firebase-api-key-security]]
+
 ## 2021-10-21
 
 - HTML: For `img` tag `src` attr, it's not needed to fetch an SVG then encode it with `base64`. Just put the URI in `src`.
