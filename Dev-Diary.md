@@ -4,12 +4,9 @@
 - Only "hard to find on google" things are noted.
 - Ordered counter-chronologically.
 - Not modularized:
-  - GitHub Wiki 0920 1003 1006
   - GitHub Pages 1007
   - GitHub Action 1010
   - Redux 0921
-  - React Hook 0923 1013 1018
-  - ES6 0924 1004 1021
   - Jest 0930 1004
   - Yarn 0930
   - TypeScript 1004 20211012
@@ -20,7 +17,9 @@
 
 ## 2021-10-29
 
-test
+- [ ] [[GitHub Wiki#GH Wiki Local Env]]
+
+## 2021-10-28
 
 ## 2021-10-24
 
@@ -31,7 +30,7 @@ test
 ## 2021-10-21
 
 - HTML: For `img` tag `src` attr, it's not needed to fetch an SVG then encode it with `base64`. Just put the URI in `src`.
-- JS: `Object.assign()` will change first var.
+- [[ES6: Object.assign()|ES6-Leaning-Note#Object.assign]]
 - MUI
   - [[MUI: Custom attributes with Typescript|MUI-(aka-Material-UI)-learning-note#Custom attributes with Typescript]]
   - [[MUI: Custom hook with class component|MUI-(aka-Material-UI)-learning-note#Custom hook with class component]]
@@ -40,7 +39,7 @@ test
 
 ## 2021-10-18
 
-- React Hook: Using setState for a JSX.Element might cause a long execution time, hence cause a memory leak.
+- [[React: Using Hooks|React Learning Note#Using Hooks]]
 
 ## 2021-10-16
 
@@ -48,9 +47,7 @@ test
 
 ## 2021-10-13
 
-- React Hook
-  - Calling useSelector, even for unused var, will cause a render.
-  - Customized hook cannot pass status, unless other status hooks like `useLocalStorage()`, `useContext()` are called.
+- [[React: Using Hooks|React Learning Note#Using Hooks]]
 
 ## 2021-10-12
 
@@ -101,12 +98,12 @@ test
 - Jest: suppresing `console.warn` `jest.spyOn(console, 'warn').mockImplementation(() => {});` (from [answer on `SO`](https://stackoverflow.com/a/58717352/16223122)), [offical doc](https://jestjs.io/docs/jest-object#jestspyonobject-methodname)
 - Jest: My jest didnt throw error because in `catch(error){}` I threw `Error`, not `error`. To avoid this "invisible" typo error, always prefer using `err`. (90min)
 - TypeScript: With `Exclude<keyof typeof CUSTOMIZED_CLASS, "prototype">` can get all `static` propeties. `Exclude<>` here is new for me.
-- ES6: class inheritence `class B extends A` needs to call `super()` and the return value of `A.constructor()` is in `B.this`.
+- [[ES6: Class inheritance|ES6-Learning-Note#Class inheritance]]
 
 ## 2021-10-03
 
 - [[Test realtime DB with jest|Firebase Learning Note#test realtime db with jest]]
-- [[GitHub Wiki Links|GitHub Wiki|GitHub flavor markdown Links]]
+- [[GitHub Wiki Links|GitHub Wiki Learning Note#GitHub flavor markdown Links]]
 
 ## 2021-09-30
 
@@ -141,18 +138,11 @@ test
 
 ## 2021-09-24
 
-- ES6
-  - [Classes are not just syntactic sugar for the prototypal pattern](https://stackoverflow.com/questions/36419713/are-es6-classes-just-syntactic-sugar-for-the-prototypal-pattern-in-javascript/47671709)
-  - [JavaScript has no user-defined operator overloading](https://stackoverflow.com/questions/43369984/change-behavior-of-operators)
-  - But the value get by `valueOf()` can be overloaded [like this](https://stackoverflow.com/questions/19620667/javascript-operator-overloading)
+- [[ES6: Overloading a built-in Class|ES6 Learning Note#Overloading a built-in Class]]
 
 ## 2021-09-23
 
-- React Hook use local storage: ([inspired by this page](https://usehooks.com/))
-  - used: [usehooks-ts](https://www.npmjs.com/package/usehooks-ts), [website](https://usehooks-typescript.com/react-hook/use-local-storage)
-  - didn't use: [react-storage-hooks](https://www.npmjs.com/package/react-storage-hooks) with advanced usage, for [not-syncing problem](https://github.com/soyguijarro/react-storage-hooks/issues/49).
-  - didn't use: [react-use-storage-state](https://www.npmjs.com/package/react-use-storage-state), low popularity.
-  - didn't use: [@rehooks/local-storage](https://www.npmjs.com/package/@rehooks/local-storage), I don't like the API names.
+- [[React: use local storage with hook|React Learning Note#Use local storage]]
 - [[MUI: Change input box autofill style|MUI-(aka-Material-UI)-learning-note#change-input-box-autofill-style--webkit-autofill]]
 
 ## 2021-09-22
@@ -171,7 +161,7 @@ test
 - [[AWS: Amplify automatically login after sign-up|AWS-Learning-note#amplify-automatically-login-after-sign-up]]
 - [[AWS: Amplify use \`@aws-amplify/cli@latest\`|AWS-Learning-note#amplify-use-aws-amplifyclilatest]]
 - [[MUI: migrate to V5|MUI-(aka-Material-UI)-learning-note#migration-from-v4-to-v5]]
-- [[GitHub flavor markdown|GitHub Wiki#GitHub flavor markdown]]
+- [[GitHub flavor markdown|GitHub Wiki Learning Note#GitHub flavor markdown]]
 - [[MUI: Fix Clicking Ripple Effect only half width|MUI-(aka-Material-UI)-learning-note#fix-clicking-ripple-effect-only-half-width]]
 
 ## 2021-09-19
