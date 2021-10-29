@@ -17,7 +17,7 @@
 
 ## 2021-10-29
 
-- [ ] [[GitHub Wiki#GH Wiki Learning Note#Local Env]]
+- [ ] [[GitHub Wiki|GH Wiki Learning Note#Local Env]]
 
 ## 2021-10-28
 
