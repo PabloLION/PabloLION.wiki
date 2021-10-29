@@ -1,6 +1,6 @@
 # Note of daily coding
 
-- This page contains short dev stories and hyperlinks to larger part of notes. 
+- This page contains short dev stories and hyperlinks to larger part of notes.
 - Only "hard to find on google" things are noted.
 - Ordered counter-chronologically.
 - Not modularized:
@@ -14,9 +14,13 @@
   - Yarn 0930
   - TypeScript 1004 20211012
   - Online Sandbox 1008
-  - Web 20211012 
+  - Web 20211012
   - CSS 1016
   - HTML 1021
+
+## 2021-10-29
+
+test
 
 ## 2021-10-24
 
@@ -44,7 +48,7 @@
 
 ## 2021-10-13
 
-- React Hook 
+- React Hook
   - Calling useSelector, even for unused var, will cause a render.
   - Customized hook cannot pass status, unless other status hooks like `useLocalStorage()`, `useContext()` are called.
 
@@ -71,13 +75,13 @@
 
 ## 2021-10-08
 
-- Online Sandbox: Testing Stackblitz and CodeSandbox. 
+- Online Sandbox: Testing Stackblitz and CodeSandbox.
   - Stackblitz is much faster but the package can only be imported from its own NPManager.
   - CodeSandbox can add [preview packages](https://github.com/mui-org/material-ui/pull/28645#issuecomment-935444237)
 
 ## 2021-10-07
 
-- GitHub Pages: 
+- GitHub Pages:
   - Hosted a [MWE with GitHub Pages](https://github.com/Pablion/pablion-questions/)
   - CRA has [Advanced Configuration](https://create-react-app.dev/docs/advanced-configuration/), like changing `PORT` and `GENERATE_SOURCEMAP`
   - CRA needs extra settings to [Build GitHub Pages for Relative Paths](https://create-react-app.dev/docs/deployment/) like "https://pablion.github.io/pablion-questions/". In the same page, there are also chapters about hosting on GitHub and Firebase.
@@ -96,7 +100,7 @@
 - Jest: `toThrow()` metohd accept `regex|string|Error|<error class>`. When passing a `string`, it will only check if "error message includes the substring". To make it a exact match, use `Error(<string>)`. [More detailed on Offical Doc](https://jestjs.io/docs/expect#tothrowerror)
 - Jest: suppresing `console.warn` `jest.spyOn(console, 'warn').mockImplementation(() => {});` (from [answer on `SO`](https://stackoverflow.com/a/58717352/16223122)), [offical doc](https://jestjs.io/docs/jest-object#jestspyonobject-methodname)
 - Jest: My jest didnt throw error because in `catch(error){}` I threw `Error`, not `error`. To avoid this "invisible" typo error, always prefer using `err`. (90min)
-- TypeScript: With `Exclude<keyof typeof CUSTOMIZED_CLASS, "prototype">` can get all `static` propeties. `Exclude<>` here is new for me. 
+- TypeScript: With `Exclude<keyof typeof CUSTOMIZED_CLASS, "prototype">` can get all `static` propeties. `Exclude<>` here is new for me.
 - ES6: class inheritence `class B extends A` needs to call `super()` and the return value of `A.constructor()` is in `B.this`.
 
 ## 2021-10-03
@@ -107,7 +111,7 @@
 ## 2021-09-30
 
 - Yarn: upgrade `npm upgrade --global yarn`
-- Jest 
+- Jest
   - Jest was for React and Mocha for Node.js
   - [This video](https://www.youtube.com/watch?v=7r4xVDI2vho&ab_channel=TraversyMedia) is not clipped, worse than the official doc.
   - All `console.log` will be shown at the end of file, together. `console.log` will increase ~60ms execution time.
