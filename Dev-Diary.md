@@ -21,6 +21,12 @@
 
 ## 2021-10-28
 
+- [ ] [[VSCE: Use non-relative path in VSCE|VSCE-Learning-Note#Use non-relative path]]
+
+## 2021-10-27
+
+- [ ] [[VSCE: Running option|VSCE-Learning-Note#Running option]]
+
 ## 2021-10-24
 
 - [ ] VSCode: why VS code cannot format `main.*.chunk.js` while chrome can (with pretty print)?

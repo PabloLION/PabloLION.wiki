@@ -11,5 +11,6 @@
   - [[Firebase Learning Note]]
   - [[React Learning Note]]
   - [[MUI (aka Material UI) learning note]]
+  - [[VSCE Learning Note]]
 - [[Job Applications]]
 - [[Structured Knowledge Base]]

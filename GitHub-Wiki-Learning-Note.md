@@ -10,7 +10,7 @@
 ## GitHub flavor markdown Links
 
 - @2021-10-03
-- Internal link like `[[]]` support syntax `[[shown|title#chapter]]` name with `-`(dash), ` `(space), and omit the space(only in `chapter`, not in `title`).
+- Internal link like `[[]]` support syntax `[[shown|title#chapter]]` name with `-`(dash), ` `(space). Omit the space is not working, only in `chapter` it won't resolve the link, in `title` it will report an error with red font color and direct to create a new page.
 - Examples:
   - [[GitHubWikiLearningNote#GitHub flavor markdown Links]]
   - [[GitHubWikiLearningNote#GitHub-flavor-markdown-Links]]
