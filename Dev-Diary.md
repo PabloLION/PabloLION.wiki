@@ -171,7 +171,7 @@ test
 - [[AWS: Amplify automatically login after sign-up|AWS-Learning-note#amplify-automatically-login-after-sign-up]]
 - [[AWS: Amplify use \`@aws-amplify/cli@latest\`|AWS-Learning-note#amplify-use-aws-amplifyclilatest]]
 - [[MUI: migrate to V5|MUI-(aka-Material-UI)-learning-note#migration-from-v4-to-v5]]
-- GitHub Wiki
+- [[GitHub flavor markdown|GitHub Wiki#GitHub flavor markdown]]
   - Cannot embed video. [Best work-around so far I'v seen](https://stackoverflow.com/a/14945782/16223122) is to add a video screen shot with hyperlink refering to the video address.
   - Had to use `<code/>`tag to quote <code>\`</code>(backtick character), `GH` Doesn't support <code>\`</code> nor <code>\<pre\></code> nor <code>\<code\></code> tag in internal link `[[]]`
   - Cannot import an `MD` to another. Best work-around: link wiki page of same repo: <code>../../wiki</code> reason here: [`github/markup#346`](https://github.com/github/markup/issues/346) and [`github/markup#172`](https://github.com/github/markup/issues/172#issuecomment-33241601).
