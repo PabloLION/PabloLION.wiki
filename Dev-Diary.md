@@ -17,7 +17,7 @@
 
 ## 2021-10-29
 
-- [ ] [[GitHub Wiki|GH Wiki Learning Note#Local Env]]
+- [ ] [[local env for GitHub Wiki|GitHub Wiki Learning Note#Local Env]]
 
 ## 2021-10-28
 
@@ -30,7 +30,7 @@
 ## 2021-10-21
 
 - HTML: For `img` tag `src` attr, it's not needed to fetch an SVG then encode it with `base64`. Just put the URI in `src`.
-- [[ES6: Object.assign()|ES6-Leaning-Note#ObjectAssign]]
+- [[ES6: Object.assign()|ES6-Learning-Note#ObjectAssign]]
 - MUI
   - [[MUI: Custom attributes with Typescript|MUI-(aka-Material-UI)-learning-note#Custom attributes with Typescript]]
   - [[MUI: Custom hook with class component|MUI-(aka-Material-UI)-learning-note#Custom hook with class component]]
