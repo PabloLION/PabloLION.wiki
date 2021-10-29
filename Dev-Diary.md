@@ -17,7 +17,7 @@
 
 ## 2021-10-29
 
-- [ ] [[local env for GitHub Wiki|GitHub Wiki Learning Note#Local Env]]
+- [ ] [[GitHub Wiki:local env for GitHub Wiki|GitHub Wiki Learning Note#Local Env]]
 
 ## 2021-10-28
 
