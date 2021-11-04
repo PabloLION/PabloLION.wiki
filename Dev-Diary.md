@@ -15,6 +15,11 @@
   - CSS 1016
   - HTML 1021
 
+## 2021-11-03
+
+- [[Firebase : Extension for Storage rules|Firebase-Learning-Note#Extension for Storage rules]]
+- [[Firebase : Fetch storage resource without login|Firebase-Learning-Note#Fetch storage resource without login]]
+
 ## 2021-10-29
 
 - [ ] [[GitHub Wiki:local env for GitHub Wiki|GitHub Wiki Learning Note#Local Env]]

@@ -83,3 +83,12 @@
 - For security, we can [Regenerate Web API key of Google Firebase](https://stackoverflow.com/questions/44838881/regenerate-web-api-key-of-google-firebase)
 - We can restrict the origin websites allowed to use the firebase app in [Google Cloud Platform](https://console.cloud.google.com/apis/credentials). In this way even knowing API key, there won't be much damage.
 
+## Extension for Storage rules
+
+- @2021-11-03
+- Used [toba.vsfire](https://marketplace.visualstudio.com/items?itemName=toba.vsfire). File name (for `VSC` lang detect) `*.rule`
+
+## Fetch storage resource without login
+
+- @2021-11-03
+- With Google Cloud Platform - Credentials set to "HTTP referrers" it's still possible to access the storage resource. [Answer on `SO`](https://stackoverflow.com/a/69821946/16223122)
