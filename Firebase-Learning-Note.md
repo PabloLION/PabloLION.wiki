@@ -92,3 +92,10 @@
 
 - @2021-11-03
 - With Google Cloud Platform - Credentials set to "HTTP referrers" it's still possible to access the storage resource. [Answer on `SO`](https://stackoverflow.com/a/69821946/16223122)
+
+## Test cloud function locally
+
+- @2021-11-05
+- Docs: the Function chapter [unit-testing](https://firebase.google.com/docs/functions/unit-testing) didn't specify how to run it(file structure, CLI `yarn test` failure with `function/test/index.test.js`). Move to emulator suite chapter.
+- Docs: [functions/get-started](https://firebase.google.com/docs/functions/get-started) and [emulator-suite/connect_and_prototype](https://firebase.google.com/docs/emulator-suite/connect_and_prototype)
+- [ ] Didn't finish this topic. Turned to Algorand

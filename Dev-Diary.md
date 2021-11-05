@@ -15,10 +15,15 @@
   - CSS 1016
   - HTML 1021
 
+## 2021-11-05
+
+- Concept [`pub/sub`](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
+- [[Firebase: Test cloud function locally|Firebase-Learning-Note#Test cloud function locally]]
+
 ## 2021-11-03
 
-- [[Firebase : Extension for Storage rules|Firebase-Learning-Note#Extension for Storage rules]]
-- [[Firebase : Fetch storage resource without login|Firebase-Learning-Note#Fetch storage resource without login]]
+- [[Firebase: Extension for Storage rules|Firebase-Learning-Note#Extension for Storage rules]]
+- [[Firebase: Fetch storage resource without login|Firebase-Learning-Note#Fetch storage resource without login]]
 
 ## 2021-10-29
 
