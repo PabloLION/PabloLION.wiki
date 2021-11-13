@@ -4,4 +4,4 @@
 - [Product Website](https://artcoin.network/)
 - AIM=(AbstrLabs Internal Messaging)
 - [[AIM readme]]
-- Current work from 2021-11-15
+- My current work from 2021-11-15
