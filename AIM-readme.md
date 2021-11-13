@@ -13,6 +13,7 @@
 
 ### Groupflows
 
-- Create an event with `/new -:<event_and_time>` then **select a reminder time** (must-do for going next step).
+- Create an event on Discord with `/new -:<event_and_time>` then **select a reminder time** (must-do for going next step).
+- Create an event on webpage or Setup your personal available time on https://www.groupflows.com/
 - [Full Guide/ on top.gg](https://top.gg/bot/773948698605781063)
 - [Groupflows Official](https://www.groupflows.com/)
