@@ -19,6 +19,7 @@
 
 - Concept [`pub/sub`](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
 - [[Firebase: Test cloud function locally|Firebase-Learning-Note#Test cloud function locally]]
+- [Algorand: get started](https://developer.algorand.org/docs/get-started/dapps/pyteal/)
 
 ## 2021-11-03
 
