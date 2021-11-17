@@ -2,7 +2,7 @@
 
 - This page contains short dev stories and hyperlinks to larger part of notes.
 - Only "hard to find on google" things are noted.
-- Ordered counter-chronologically.
+- Ordered counter-chro nologically.
 - Not modularized:
   - GitHub Pages 1007
   - GitHub Action 1010
@@ -14,6 +14,38 @@
   - Web 20211012
   - CSS 1016
   - HTML 1021
+  - NAS 1109
+  - Mac 1109
+  - Node 1110 1111
+
+## 2021-11-12
+
+- Discord server `𝔸𝕀𝕄`: Readme
+
+## 2021-11-11
+
+- [Node.js](https://www.youtube.com/watch?v=TlB_eWDSMt)
+- [Node with `TS`](https://www.youtube.com/watch?v=1UcLoOD1lRM)
+- [yargs for CLI](https://www.youtube.com/watch?v=7rU6Iu6Oq6E)
+- [Permission denied yarn/npm link](https://github.com/yarnpkg/yarn/issues/3587)
+
+## 2021-11-10
+
+- Mac: M1+VSCode: There is a version for arm64, which runs terminal with `arch>arm64`, different from `arch>i386` from universal Mac version. Found [here](https://github.com/microsoft/vscode/issues/116763)
+- [Node CLI(JS)](https://www.youtube.com/watch?v=s2h28p4s-Xs&ab_channel=Twilio)
+
+## 2021-11-09
+
+- Mac: CapsLock in Chinese version `中/英` can switch to English with half-width punctuation.
+- NAS(synology): Excessive disk activity
+  - Tried: `swapoff -a` from https://www.geeksforgeeks.org/how-to-permanently-disable-swap-in-linux/
+  - Tried: disable time machine automatically back up.
+  - [ ] Still watching
+
+## 2021-11-05
+
+- Concept [`pub/sub`](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern)
+- [[Firebase: Test cloud function locally|Firebase-Learning-Note#Test cloud function locally]]
 
 ## 2021-11-05
 
