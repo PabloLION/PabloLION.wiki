@@ -2,7 +2,7 @@
 
 - This page contains short dev stories and hyperlinks to larger part of notes.
 - Only "hard to find on google" things are noted.
-- Ordered counter-chro nologically.
+- Ordered counter-chronologically.
 - Not modularized:
   - GitHub Pages 1007
   - GitHub Action 1010
@@ -17,10 +17,50 @@
   - NAS 1109
   - Mac 1109
   - Node 1110 1111
+  - UNTRACKED since 1112
+
+## 2021-11-18
+
+- ZKP terms: #GATHER_POINT
+
+  | Field   | Term   | Definition                   |
+  | ------- | ------ | ---------------------------- |
+  | zkSNARK | QAP    | Quadratic Arithmetic Program |
+  | zkSNARK | Circom | language for SNAKR functions |
+
+- completeness/soundness: necessity and sufficiency in knowledge $\Leftrightarrow$ proof.
+
+## 2021-11-17
+
+- ZKP#idea: In an (interactive) ZKP system, the prover can fool the verifier plagiarizing the same answer from a real ZKP prover. Like I request a 3-color map from M$, and M$ doesn't have the answer, but he asks google with same question and google's prover was real. Idea from reading [Origin3](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer-part-2/)
+- Schnorr protocol=[Schnorr signature](https://en.wikipedia.org/wiki/Schnorr_signature): an algorithm for signing messages based on [Schnorr group](https://en.wikipedia.org/wiki/Schnorr_group).
+- ZKP:NIZK: [NIZK](https://en.wikipedia.org/wiki/Non-interactive_zero-knowledge) is a type of zero-knowledge proof. Core: a decent hash function lying around
+
+## 2021-11-16
+
+- [ ] More on NPComplete Problems: Reading list [Origin1](https://www.geeksforgeeks.org/proof-that-independent-set-in-graph-theory-is-np-complete/)
+- NPComplete Problem: Independent set $\leq_P$ Clique Problem. [Origin1](https://www.geeksforgeeks.org/proof-that-independent-set-in-graph-theory-is-np-complete/)
+- 3-SAT $\leq_P$ 3-Coloring. [Origin1](https://www.geeksforgeeks.org/proof-that-independent-set-in-graph-theory-is-np-complete/)
+- NPComplete Problem: 3-SAT $\leq_P$ Independent Set. [Origin2](https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/sat.pdf)
+
+## 2021-11-15
+
+- ZKP, simulator: Verifier's move cannot be predictable, this includes that time is not reversible.
+- ZKP#idea with probabilistic model: Prover: I will score 60% of total points.
+- ZKP is based on cryptographic algorithm: https://en.wikipedia.org/wiki/Commitment_scheme We can change the key so that the "authenticator" sees different result when opening the box with different keys? Just like the "time machine experiment" in https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/ The cost is to break the hash-key system, so maybe its practically safe.
+
+- ZKP#idea: Any NP-complete problem can be designed into a cryptographic algorithm.
+- ZKP#idea: We can also use ZKP to verify messages like password without passing it. (e.g. require&compare Hash(msg+'a'), Hash(msg+'b'), Hash(msg+'c'), although practically this is worse than just using an asymmetric cryptography.)
+- UX: If a setting needs to confirm/save. Use a floating button or put the button at the beginning.
+- Crypto Currency: mint:
+  > Minting is the process of validating information, creating a new block, and recording that information into the blockchain. Thus, Proof-of-Stake is the minting process for how blocks are created and how data is added to a block.
+  > [Origin](https://phemex.com/blogs/crypto-minting-vs-crypto-mining)
+  > Creating new crypto coins using a proof-of-stake (PoS) consensus algorithm. In contrast, proof-of-work (PoW) cryptos come into existence by being "mined." The mining and minting terms were created from real-world coin making. Gold and silver are "mined" out of the ground and then "minted" into coins for circulation.
+  > [Origin](https://www.pcmag.com/encyclopedia/term/crypto-minting)
 
 ## 2021-11-12
 
-- Discord server `𝔸𝕀𝕄`: Readme
+- Discord server `𝔸𝕀𝕄`: Readme (discarded) @2021-11-15
 
 ## 2021-11-11
 
@@ -40,7 +80,7 @@
 - NAS(synology): Excessive disk activity
   - Tried: `swapoff -a` from https://www.geeksforgeeks.org/how-to-permanently-disable-swap-in-linux/
   - Tried: disable time machine automatically back up.
-  - [ ] Still watching
+  - [ ] Still watching (observation @2021-11-15: much less noise)
 
 ## 2021-11-05
 
