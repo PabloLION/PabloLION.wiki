@@ -21,6 +21,17 @@
 
 ## 2021-11-18
 
+- DEV-10
+
+| Real World          | ARTcoin            |
+| ------------------- | ------------------ |
+| ARTcoin             | gold               |
+| aUSD                | USD                |
+| deposit             | Stake              |
+| interest of deposit | mint aUSD with ART |
+
+- Learn Coursera[[link needed]]
+
 - ZKP terms: #GATHER_POINT
 
   | Field   | Term   | Definition                   |
