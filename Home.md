@@ -1,6 +1,6 @@
 # ❤ Warm Welcome to the Pablion's Knowledge Base ❤
 
-@2021-11-25 Moved to https://note.pablolion.com/ with [`MKdocs`](https://www.mkdocs.org/) and [`Obsidian`](https://obsidian.md/), [`obsidian-export`](https://github.com/zoni/obsidian-export), with theme[squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material)
+@2021-11-25 Moved to https://note.pablolion.com/ with [`MKdocs`](https://www.mkdocs.org/) and [`Obsidian`](https://obsidian.md/), [`obsidian-export`](https://github.com/zoni/obsidian-export), with theme [squidfunk/mkdocs-material](https://github.com/squidfunk/mkdocs-material)
 
 I moved here since 2021-09-14. This is still a test phase, I'm still looking for a wiki-like place. So far I've tried: `Hexo` and `Obsidian`. On my list: `MKdocs`.
 @2021-11-19 I think I'll move to `MKdocs`.
