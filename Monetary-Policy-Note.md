@@ -4,14 +4,15 @@
 
 ## 0. Basic Definitions
 
-| Definition  | Description      |
-| ----------- | ---------------- |
-| C           | Cost/Consumption |
-| L           | Labor            |
-| M \_(0,1,2) | Money            |
-| Y           | Yield            |
-| P           | Price            |
-| Q           | Quantity         |
+| Definition  | Description        |
+| ----------- | ------------------ |
+| C           | Cost/Consumption   |
+| L           | Labor              |
+| M \_(0,1,2) | Money              |
+| U           | Utility (function) |
+| Y           | Yield              |
+| P           | Price              |
+| Q           | Quantity           |
 
 ## 1. Stylized Facts of Monetary Economics
 
@@ -34,6 +35,10 @@
 
 ## 2-3 imperfect competition and price setting
 
+- [ ] Q19: (Think: why?) elasticity of demand
+      [Wiki: Price elasticity of demand](https://en.wikipedia.org/wiki/Price_elasticity_of_demand) related [Wiki Veblen good](https://en.wikipedia.org/wiki/Veblen_good) [Wiki Giffen good](https://en.wikipedia.org/wiki/Giffen_good)
+- [ ] Q20: (What does $-\frac{1}{\gamma}L^\gamma$ mean?)
+- [ ] Q21: (What is $W$, HH= household)
 - [ ] Q22: (what is $L_i$ and $\gamma$?)
 - [ ] Q23: (what is $P_i$ and $\eta$?)
 - perfect competition https://www.investopedia.com/terms/p/perfectcompetition.asp
